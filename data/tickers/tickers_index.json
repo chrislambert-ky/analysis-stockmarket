@@ -24,183 +24,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:04.091193+00:00",
+    "last_updated": "2026-11-30T23:35:55.501886+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/AAPL/AAPL-2005.parquet",
         "min_date": "2005-01-03",
         "max_date": "2005-12-30",
         "row_count": 252,
-        "size_bytes": 107342,
-        "last_updated": "2026-11-28T23:36:04.100444+00:00"
+        "size_bytes": 107296,
+        "last_updated": "2026-11-30T23:35:55.510242+00:00"
       },
       "2006": {
         "path": "data/tickers/AAPL/AAPL-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 108676,
-        "last_updated": "2026-11-28T23:36:04.108967+00:00"
+        "size_bytes": 108707,
+        "last_updated": "2026-11-30T23:35:55.518247+00:00"
       },
       "2007": {
         "path": "data/tickers/AAPL/AAPL-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 109773,
-        "last_updated": "2026-11-28T23:36:04.117169+00:00"
+        "size_bytes": 109810,
+        "last_updated": "2026-11-30T23:35:55.526149+00:00"
       },
       "2008": {
         "path": "data/tickers/AAPL/AAPL-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 111261,
-        "last_updated": "2026-11-28T23:36:04.125210+00:00"
+        "size_bytes": 111289,
+        "last_updated": "2026-11-30T23:35:55.534116+00:00"
       },
       "2009": {
         "path": "data/tickers/AAPL/AAPL-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 110487,
-        "last_updated": "2026-11-28T23:36:04.133282+00:00"
+        "size_bytes": 110475,
+        "last_updated": "2026-11-30T23:35:55.541890+00:00"
       },
       "2010": {
         "path": "data/tickers/AAPL/AAPL-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 110862,
-        "last_updated": "2026-11-28T23:36:04.141375+00:00"
+        "size_bytes": 110876,
+        "last_updated": "2026-11-30T23:35:55.549472+00:00"
       },
       "2011": {
         "path": "data/tickers/AAPL/AAPL-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 109072,
-        "last_updated": "2026-11-28T23:36:04.149453+00:00"
+        "size_bytes": 109066,
+        "last_updated": "2026-11-30T23:35:55.556995+00:00"
       },
       "2012": {
         "path": "data/tickers/AAPL/AAPL-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 110238,
-        "last_updated": "2026-11-28T23:36:04.157686+00:00"
+        "size_bytes": 110273,
+        "last_updated": "2026-11-30T23:35:55.564428+00:00"
       },
       "2013": {
         "path": "data/tickers/AAPL/AAPL-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 110509,
-        "last_updated": "2026-11-28T23:36:04.165862+00:00"
+        "size_bytes": 110543,
+        "last_updated": "2026-11-30T23:35:55.571870+00:00"
       },
       "2014": {
         "path": "data/tickers/AAPL/AAPL-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 109609,
-        "last_updated": "2026-11-28T23:36:04.173927+00:00"
+        "size_bytes": 109682,
+        "last_updated": "2026-11-30T23:35:55.579360+00:00"
       },
       "2015": {
         "path": "data/tickers/AAPL/AAPL-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 109998,
-        "last_updated": "2026-11-28T23:36:04.181953+00:00"
+        "size_bytes": 110065,
+        "last_updated": "2026-11-30T23:35:55.586791+00:00"
       },
       "2016": {
         "path": "data/tickers/AAPL/AAPL-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 109299,
-        "last_updated": "2026-11-28T23:36:04.190281+00:00"
+        "size_bytes": 109309,
+        "last_updated": "2026-11-30T23:35:55.594319+00:00"
       },
       "2017": {
         "path": "data/tickers/AAPL/AAPL-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 108120,
-        "last_updated": "2026-11-28T23:36:04.198662+00:00"
+        "size_bytes": 108097,
+        "last_updated": "2026-11-30T23:35:55.601773+00:00"
       },
       "2018": {
         "path": "data/tickers/AAPL/AAPL-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 109837,
-        "last_updated": "2026-11-28T23:36:04.207289+00:00"
+        "size_bytes": 109718,
+        "last_updated": "2026-11-30T23:35:55.609325+00:00"
       },
       "2019": {
         "path": "data/tickers/AAPL/AAPL-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 110705,
-        "last_updated": "2026-11-28T23:36:04.215913+00:00"
+        "size_bytes": 110727,
+        "last_updated": "2026-11-30T23:35:55.616829+00:00"
       },
       "2020": {
         "path": "data/tickers/AAPL/AAPL-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 112330,
-        "last_updated": "2026-11-28T23:36:04.224695+00:00"
+        "size_bytes": 112275,
+        "last_updated": "2026-11-30T23:35:55.624378+00:00"
       },
       "2021": {
         "path": "data/tickers/AAPL/AAPL-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 110453,
-        "last_updated": "2026-11-28T23:36:04.233122+00:00"
+        "size_bytes": 110465,
+        "last_updated": "2026-11-30T23:35:55.631864+00:00"
       },
       "2022": {
         "path": "data/tickers/AAPL/AAPL-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 110551,
-        "last_updated": "2026-11-28T23:36:04.241385+00:00"
+        "size_bytes": 110635,
+        "last_updated": "2026-11-30T23:35:55.639333+00:00"
       },
       "2023": {
         "path": "data/tickers/AAPL/AAPL-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 109457,
-        "last_updated": "2026-11-28T23:36:04.249523+00:00"
+        "size_bytes": 109506,
+        "last_updated": "2026-11-30T23:35:55.646849+00:00"
       },
       "2024": {
         "path": "data/tickers/AAPL/AAPL-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 110217,
-        "last_updated": "2026-11-28T23:36:04.257856+00:00"
+        "size_bytes": 110345,
+        "last_updated": "2026-11-30T23:35:55.654327+00:00"
       },
       "2025": {
         "path": "data/tickers/AAPL/AAPL-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 109982,
-        "last_updated": "2026-11-28T23:36:04.266084+00:00"
+        "size_bytes": 109978,
+        "last_updated": "2026-11-30T23:35:55.661866+00:00"
       },
       "2026": {
         "path": "data/tickers/AAPL/AAPL-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 105054,
-        "last_updated": "2026-11-28T23:36:04.274202+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 105305,
+        "last_updated": "2026-11-30T23:35:55.669677+00:00"
       }
     }
   },
@@ -220,111 +220,111 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:04.278729+00:00",
+    "last_updated": "2026-11-30T23:35:55.674365+00:00",
     "files": {
       "2014": {
         "path": "data/tickers/ALLY/ALLY-2014.parquet",
         "min_date": "2014-01-28",
         "max_date": "2014-12-31",
         "row_count": 235,
-        "size_bytes": 85916,
-        "last_updated": "2026-11-28T23:36:04.286719+00:00"
+        "size_bytes": 85921,
+        "last_updated": "2026-11-30T23:35:55.681892+00:00"
       },
       "2015": {
         "path": "data/tickers/ALLY/ALLY-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 99321,
-        "last_updated": "2026-11-28T23:36:04.294830+00:00"
+        "size_bytes": 99324,
+        "last_updated": "2026-11-30T23:35:55.689520+00:00"
       },
       "2016": {
         "path": "data/tickers/ALLY/ALLY-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 102772,
-        "last_updated": "2026-11-28T23:36:04.303074+00:00"
+        "size_bytes": 102781,
+        "last_updated": "2026-11-30T23:35:55.697246+00:00"
       },
       "2017": {
         "path": "data/tickers/ALLY/ALLY-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 107120,
-        "last_updated": "2026-11-28T23:36:04.311254+00:00"
+        "size_bytes": 107205,
+        "last_updated": "2026-11-30T23:35:55.704928+00:00"
       },
       "2018": {
         "path": "data/tickers/ALLY/ALLY-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 104868,
-        "last_updated": "2026-11-28T23:36:04.319390+00:00"
+        "size_bytes": 104872,
+        "last_updated": "2026-11-30T23:35:55.712452+00:00"
       },
       "2019": {
         "path": "data/tickers/ALLY/ALLY-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 106214,
-        "last_updated": "2026-11-28T23:36:04.327840+00:00"
+        "size_bytes": 106277,
+        "last_updated": "2026-11-30T23:35:55.720008+00:00"
       },
       "2020": {
         "path": "data/tickers/ALLY/ALLY-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 111409,
-        "last_updated": "2026-11-28T23:36:04.336424+00:00"
+        "size_bytes": 111458,
+        "last_updated": "2026-11-30T23:35:55.727492+00:00"
       },
       "2021": {
         "path": "data/tickers/ALLY/ALLY-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 109241,
-        "last_updated": "2026-11-28T23:36:04.344913+00:00"
+        "size_bytes": 109250,
+        "last_updated": "2026-11-30T23:35:55.735178+00:00"
       },
       "2022": {
         "path": "data/tickers/ALLY/ALLY-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 110283,
-        "last_updated": "2026-11-28T23:36:04.353365+00:00"
+        "size_bytes": 110353,
+        "last_updated": "2026-11-30T23:35:55.742699+00:00"
       },
       "2023": {
         "path": "data/tickers/ALLY/ALLY-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 108716,
-        "last_updated": "2026-11-28T23:36:04.361651+00:00"
+        "size_bytes": 108722,
+        "last_updated": "2026-11-30T23:35:55.750176+00:00"
       },
       "2024": {
         "path": "data/tickers/ALLY/ALLY-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 108605,
-        "last_updated": "2026-11-28T23:36:04.370083+00:00"
+        "size_bytes": 108618,
+        "last_updated": "2026-11-30T23:35:55.757617+00:00"
       },
       "2025": {
         "path": "data/tickers/ALLY/ALLY-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 108279,
-        "last_updated": "2026-11-28T23:36:04.378494+00:00"
+        "size_bytes": 108295,
+        "last_updated": "2026-11-30T23:35:55.765121+00:00"
       },
       "2026": {
         "path": "data/tickers/ALLY/ALLY-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 102910,
-        "last_updated": "2026-11-28T23:36:04.386636+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 103096,
+        "last_updated": "2026-11-30T23:35:55.772549+00:00"
       }
     }
   },
@@ -353,7 +353,7 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:04.393299+00:00",
+    "last_updated": "2026-11-30T23:35:55.779351+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/AMZN/AMZN-2005.parquet",
@@ -361,7 +361,7 @@
         "max_date": "2005-12-30",
         "row_count": 252,
         "size_bytes": 101763,
-        "last_updated": "2026-11-28T23:36:04.401816+00:00"
+        "last_updated": "2026-11-30T23:35:55.787370+00:00"
       },
       "2006": {
         "path": "data/tickers/AMZN/AMZN-2006.parquet",
@@ -369,7 +369,7 @@
         "max_date": "2006-12-29",
         "row_count": 251,
         "size_bytes": 103642,
-        "last_updated": "2026-11-28T23:36:04.410139+00:00"
+        "last_updated": "2026-11-30T23:35:55.795117+00:00"
       },
       "2007": {
         "path": "data/tickers/AMZN/AMZN-2007.parquet",
@@ -377,7 +377,7 @@
         "max_date": "2007-12-31",
         "row_count": 251,
         "size_bytes": 106136,
-        "last_updated": "2026-11-28T23:36:04.418419+00:00"
+        "last_updated": "2026-11-30T23:35:55.802726+00:00"
       },
       "2008": {
         "path": "data/tickers/AMZN/AMZN-2008.parquet",
@@ -385,7 +385,7 @@
         "max_date": "2008-12-31",
         "row_count": 253,
         "size_bytes": 107194,
-        "last_updated": "2026-11-28T23:36:04.426617+00:00"
+        "last_updated": "2026-11-30T23:35:55.810427+00:00"
       },
       "2009": {
         "path": "data/tickers/AMZN/AMZN-2009.parquet",
@@ -393,7 +393,7 @@
         "max_date": "2009-12-31",
         "row_count": 252,
         "size_bytes": 107343,
-        "last_updated": "2026-11-28T23:36:04.434995+00:00"
+        "last_updated": "2026-11-30T23:35:55.818094+00:00"
       },
       "2010": {
         "path": "data/tickers/AMZN/AMZN-2010.parquet",
@@ -401,7 +401,7 @@
         "max_date": "2010-12-31",
         "row_count": 252,
         "size_bytes": 105984,
-        "last_updated": "2026-11-28T23:36:04.443310+00:00"
+        "last_updated": "2026-11-30T23:35:55.825706+00:00"
       },
       "2011": {
         "path": "data/tickers/AMZN/AMZN-2011.parquet",
@@ -409,7 +409,7 @@
         "max_date": "2011-12-30",
         "row_count": 252,
         "size_bytes": 107174,
-        "last_updated": "2026-11-28T23:36:04.451619+00:00"
+        "last_updated": "2026-11-30T23:35:55.833759+00:00"
       },
       "2012": {
         "path": "data/tickers/AMZN/AMZN-2012.parquet",
@@ -417,7 +417,7 @@
         "max_date": "2012-12-31",
         "row_count": 250,
         "size_bytes": 106300,
-        "last_updated": "2026-11-28T23:36:04.459855+00:00"
+        "last_updated": "2026-11-30T23:35:55.841632+00:00"
       },
       "2013": {
         "path": "data/tickers/AMZN/AMZN-2013.parquet",
@@ -425,7 +425,7 @@
         "max_date": "2013-12-31",
         "row_count": 252,
         "size_bytes": 107503,
-        "last_updated": "2026-11-28T23:36:04.468206+00:00"
+        "last_updated": "2026-11-30T23:35:55.849320+00:00"
       },
       "2014": {
         "path": "data/tickers/AMZN/AMZN-2014.parquet",
@@ -433,7 +433,7 @@
         "max_date": "2014-12-31",
         "row_count": 252,
         "size_bytes": 107575,
-        "last_updated": "2026-11-28T23:36:04.476433+00:00"
+        "last_updated": "2026-11-30T23:35:55.857347+00:00"
       },
       "2015": {
         "path": "data/tickers/AMZN/AMZN-2015.parquet",
@@ -441,7 +441,7 @@
         "max_date": "2015-12-31",
         "row_count": 252,
         "size_bytes": 107367,
-        "last_updated": "2026-11-28T23:36:04.484631+00:00"
+        "last_updated": "2026-11-30T23:35:55.865107+00:00"
       },
       "2016": {
         "path": "data/tickers/AMZN/AMZN-2016.parquet",
@@ -449,7 +449,7 @@
         "max_date": "2016-12-30",
         "row_count": 252,
         "size_bytes": 107161,
-        "last_updated": "2026-11-28T23:36:04.492848+00:00"
+        "last_updated": "2026-11-30T23:35:55.873197+00:00"
       },
       "2017": {
         "path": "data/tickers/AMZN/AMZN-2017.parquet",
@@ -457,7 +457,7 @@
         "max_date": "2017-12-29",
         "row_count": 251,
         "size_bytes": 106130,
-        "last_updated": "2026-11-28T23:36:04.501394+00:00"
+        "last_updated": "2026-11-30T23:35:55.880918+00:00"
       },
       "2018": {
         "path": "data/tickers/AMZN/AMZN-2018.parquet",
@@ -465,7 +465,7 @@
         "max_date": "2018-12-31",
         "row_count": 251,
         "size_bytes": 107275,
-        "last_updated": "2026-11-28T23:36:04.509655+00:00"
+        "last_updated": "2026-11-30T23:35:55.888656+00:00"
       },
       "2019": {
         "path": "data/tickers/AMZN/AMZN-2019.parquet",
@@ -473,7 +473,7 @@
         "max_date": "2019-12-31",
         "row_count": 252,
         "size_bytes": 106817,
-        "last_updated": "2026-11-28T23:36:04.517973+00:00"
+        "last_updated": "2026-11-30T23:35:55.896692+00:00"
       },
       "2020": {
         "path": "data/tickers/AMZN/AMZN-2020.parquet",
@@ -481,7 +481,7 @@
         "max_date": "2020-12-31",
         "row_count": 253,
         "size_bytes": 108327,
-        "last_updated": "2026-11-28T23:36:04.526359+00:00"
+        "last_updated": "2026-11-30T23:35:55.904378+00:00"
       },
       "2021": {
         "path": "data/tickers/AMZN/AMZN-2021.parquet",
@@ -489,7 +489,7 @@
         "max_date": "2021-12-31",
         "row_count": 252,
         "size_bytes": 106604,
-        "last_updated": "2026-11-28T23:36:04.534662+00:00"
+        "last_updated": "2026-11-30T23:35:55.912124+00:00"
       },
       "2022": {
         "path": "data/tickers/AMZN/AMZN-2022.parquet",
@@ -497,7 +497,7 @@
         "max_date": "2022-12-30",
         "row_count": 251,
         "size_bytes": 107548,
-        "last_updated": "2026-11-28T23:36:04.543052+00:00"
+        "last_updated": "2026-11-30T23:35:55.920078+00:00"
       },
       "2023": {
         "path": "data/tickers/AMZN/AMZN-2023.parquet",
@@ -505,7 +505,7 @@
         "max_date": "2023-12-29",
         "row_count": 250,
         "size_bytes": 103626,
-        "last_updated": "2026-11-28T23:36:04.551326+00:00"
+        "last_updated": "2026-11-30T23:35:55.928117+00:00"
       },
       "2024": {
         "path": "data/tickers/AMZN/AMZN-2024.parquet",
@@ -513,7 +513,7 @@
         "max_date": "2024-12-31",
         "row_count": 252,
         "size_bytes": 103304,
-        "last_updated": "2026-11-28T23:36:04.559549+00:00"
+        "last_updated": "2026-11-30T23:35:55.936041+00:00"
       },
       "2025": {
         "path": "data/tickers/AMZN/AMZN-2025.parquet",
@@ -521,15 +521,15 @@
         "max_date": "2025-12-31",
         "row_count": 250,
         "size_bytes": 103920,
-        "last_updated": "2026-11-28T23:36:04.567806+00:00"
+        "last_updated": "2026-11-30T23:35:55.944145+00:00"
       },
       "2026": {
         "path": "data/tickers/AMZN/AMZN-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 99489,
-        "last_updated": "2026-11-28T23:36:04.575931+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 99649,
+        "last_updated": "2026-11-30T23:35:55.952002+00:00"
       }
     }
   },
@@ -543,47 +543,47 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:04.578975+00:00",
+    "last_updated": "2026-11-30T23:35:55.955140+00:00",
     "files": {
       "2020": {
         "path": "data/tickers/FBCG/FBCG-2020.parquet",
         "min_date": "2020-06-05",
         "max_date": "2020-12-31",
         "row_count": 146,
-        "size_bytes": 81843,
-        "last_updated": "2026-11-28T23:36:04.586943+00:00"
+        "size_bytes": 81897,
+        "last_updated": "2026-11-30T23:35:55.962672+00:00"
       },
       "2021": {
         "path": "data/tickers/FBCG/FBCG-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 103204,
-        "last_updated": "2026-11-28T23:36:04.595225+00:00"
+        "size_bytes": 103208,
+        "last_updated": "2026-11-30T23:35:55.970564+00:00"
       },
       "2022": {
         "path": "data/tickers/FBCG/FBCG-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 107440,
-        "last_updated": "2026-11-28T23:36:04.603587+00:00"
+        "size_bytes": 107458,
+        "last_updated": "2026-11-30T23:35:55.978263+00:00"
       },
       "2023": {
         "path": "data/tickers/FBCG/FBCG-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 106002,
-        "last_updated": "2026-11-28T23:36:04.611845+00:00"
+        "size_bytes": 106009,
+        "last_updated": "2026-11-30T23:35:55.986064+00:00"
       },
       "2024": {
         "path": "data/tickers/FBCG/FBCG-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 107596,
-        "last_updated": "2026-11-28T23:36:04.619946+00:00"
+        "size_bytes": 107611,
+        "last_updated": "2026-11-30T23:35:55.993969+00:00"
       },
       "2025": {
         "path": "data/tickers/FBCG/FBCG-2025.parquet",
@@ -591,15 +591,15 @@
         "max_date": "2025-12-31",
         "row_count": 250,
         "size_bytes": 107936,
-        "last_updated": "2026-11-28T23:36:04.627912+00:00"
+        "last_updated": "2026-11-30T23:35:56.001832+00:00"
       },
       "2026": {
         "path": "data/tickers/FBCG/FBCG-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 96192,
-        "last_updated": "2026-11-28T23:36:04.636046+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 96300,
+        "last_updated": "2026-11-30T23:35:56.009531+00:00"
       }
     }
   },
@@ -612,39 +612,39 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:04.638944+00:00",
+    "last_updated": "2026-11-30T23:35:56.012532+00:00",
     "files": {
       "2021": {
         "path": "data/tickers/FMAG/FMAG-2021.parquet",
         "min_date": "2021-02-04",
         "max_date": "2021-12-31",
         "row_count": 230,
-        "size_bytes": 100568,
-        "last_updated": "2026-11-28T23:36:04.647025+00:00"
+        "size_bytes": 100526,
+        "last_updated": "2026-11-30T23:35:56.020321+00:00"
       },
       "2022": {
         "path": "data/tickers/FMAG/FMAG-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 108409,
-        "last_updated": "2026-11-28T23:36:04.655357+00:00"
+        "size_bytes": 108338,
+        "last_updated": "2026-11-30T23:35:56.028186+00:00"
       },
       "2023": {
         "path": "data/tickers/FMAG/FMAG-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 105831,
-        "last_updated": "2026-11-28T23:36:04.663491+00:00"
+        "size_bytes": 105806,
+        "last_updated": "2026-11-30T23:35:56.036023+00:00"
       },
       "2024": {
         "path": "data/tickers/FMAG/FMAG-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 106318,
-        "last_updated": "2026-11-28T23:36:04.671558+00:00"
+        "size_bytes": 106319,
+        "last_updated": "2026-11-30T23:35:56.043793+00:00"
       },
       "2025": {
         "path": "data/tickers/FMAG/FMAG-2025.parquet",
@@ -652,15 +652,15 @@
         "max_date": "2025-12-31",
         "row_count": 250,
         "size_bytes": 102425,
-        "last_updated": "2026-11-28T23:36:04.679587+00:00"
+        "last_updated": "2026-11-30T23:35:56.051446+00:00"
       },
       "2026": {
         "path": "data/tickers/FMAG/FMAG-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 100167,
-        "last_updated": "2026-11-28T23:36:04.687723+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 100397,
+        "last_updated": "2026-11-30T23:35:56.059145+00:00"
       }
     }
   },
@@ -689,183 +689,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:04.694310+00:00",
+    "last_updated": "2026-11-30T23:35:56.065970+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/GOOGL/GOOGL-2005.parquet",
         "min_date": "2005-01-03",
         "max_date": "2005-12-30",
         "row_count": 252,
-        "size_bytes": 110227,
-        "last_updated": "2026-11-28T23:36:04.702840+00:00"
+        "size_bytes": 110177,
+        "last_updated": "2026-11-30T23:35:56.073990+00:00"
       },
       "2006": {
         "path": "data/tickers/GOOGL/GOOGL-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 110302,
-        "last_updated": "2026-11-28T23:36:04.711032+00:00"
+        "size_bytes": 110380,
+        "last_updated": "2026-11-30T23:35:56.081824+00:00"
       },
       "2007": {
         "path": "data/tickers/GOOGL/GOOGL-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 109951,
-        "last_updated": "2026-11-28T23:36:04.719188+00:00"
+        "size_bytes": 109949,
+        "last_updated": "2026-11-30T23:35:56.089374+00:00"
       },
       "2008": {
         "path": "data/tickers/GOOGL/GOOGL-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 112301,
-        "last_updated": "2026-11-28T23:36:04.727305+00:00"
+        "size_bytes": 112255,
+        "last_updated": "2026-11-30T23:35:56.096882+00:00"
       },
       "2009": {
         "path": "data/tickers/GOOGL/GOOGL-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 110700,
-        "last_updated": "2026-11-28T23:36:04.735518+00:00"
+        "size_bytes": 110707,
+        "last_updated": "2026-11-30T23:35:56.104686+00:00"
       },
       "2010": {
         "path": "data/tickers/GOOGL/GOOGL-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 110649,
-        "last_updated": "2026-11-28T23:36:04.743644+00:00"
+        "size_bytes": 110690,
+        "last_updated": "2026-11-30T23:35:56.112214+00:00"
       },
       "2011": {
         "path": "data/tickers/GOOGL/GOOGL-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 109904,
-        "last_updated": "2026-11-28T23:36:04.751959+00:00"
+        "size_bytes": 109897,
+        "last_updated": "2026-11-30T23:35:56.119610+00:00"
       },
       "2012": {
         "path": "data/tickers/GOOGL/GOOGL-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 109851,
-        "last_updated": "2026-11-28T23:36:04.760262+00:00"
+        "size_bytes": 109908,
+        "last_updated": "2026-11-30T23:35:56.127045+00:00"
       },
       "2013": {
         "path": "data/tickers/GOOGL/GOOGL-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 109601,
-        "last_updated": "2026-11-28T23:36:04.768426+00:00"
+        "size_bytes": 109589,
+        "last_updated": "2026-11-30T23:35:56.134470+00:00"
       },
       "2014": {
         "path": "data/tickers/GOOGL/GOOGL-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 109355,
-        "last_updated": "2026-11-28T23:36:04.776622+00:00"
+        "size_bytes": 109397,
+        "last_updated": "2026-11-30T23:35:56.141949+00:00"
       },
       "2015": {
         "path": "data/tickers/GOOGL/GOOGL-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 110052,
-        "last_updated": "2026-11-28T23:36:04.784911+00:00"
+        "size_bytes": 110150,
+        "last_updated": "2026-11-30T23:35:56.149430+00:00"
       },
       "2016": {
         "path": "data/tickers/GOOGL/GOOGL-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 108758,
-        "last_updated": "2026-11-28T23:36:04.793189+00:00"
+        "size_bytes": 108876,
+        "last_updated": "2026-11-30T23:35:56.156925+00:00"
       },
       "2017": {
         "path": "data/tickers/GOOGL/GOOGL-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 108541,
-        "last_updated": "2026-11-28T23:36:04.801747+00:00"
+        "size_bytes": 108627,
+        "last_updated": "2026-11-30T23:35:56.164330+00:00"
       },
       "2018": {
         "path": "data/tickers/GOOGL/GOOGL-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 109547,
-        "last_updated": "2026-11-28T23:36:04.809934+00:00"
+        "size_bytes": 109572,
+        "last_updated": "2026-11-30T23:35:56.172017+00:00"
       },
       "2019": {
         "path": "data/tickers/GOOGL/GOOGL-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 109782,
-        "last_updated": "2026-11-28T23:36:04.818084+00:00"
+        "size_bytes": 109835,
+        "last_updated": "2026-11-30T23:35:56.179484+00:00"
       },
       "2020": {
         "path": "data/tickers/GOOGL/GOOGL-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 111472,
-        "last_updated": "2026-11-28T23:36:04.826228+00:00"
+        "size_bytes": 111563,
+        "last_updated": "2026-11-30T23:35:56.186896+00:00"
       },
       "2021": {
         "path": "data/tickers/GOOGL/GOOGL-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 110640,
-        "last_updated": "2026-11-28T23:36:04.834336+00:00"
+        "size_bytes": 110730,
+        "last_updated": "2026-11-30T23:35:56.194245+00:00"
       },
       "2022": {
         "path": "data/tickers/GOOGL/GOOGL-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 111316,
-        "last_updated": "2026-11-28T23:36:04.842654+00:00"
+        "size_bytes": 111315,
+        "last_updated": "2026-11-30T23:35:56.201702+00:00"
       },
       "2023": {
         "path": "data/tickers/GOOGL/GOOGL-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 109023,
-        "last_updated": "2026-11-28T23:36:04.850922+00:00"
+        "size_bytes": 108962,
+        "last_updated": "2026-11-30T23:35:56.209794+00:00"
       },
       "2024": {
         "path": "data/tickers/GOOGL/GOOGL-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 110544,
-        "last_updated": "2026-11-28T23:36:04.859071+00:00"
+        "size_bytes": 110643,
+        "last_updated": "2026-11-30T23:35:56.217256+00:00"
       },
       "2025": {
         "path": "data/tickers/GOOGL/GOOGL-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 111440,
-        "last_updated": "2026-11-28T23:36:04.867372+00:00"
+        "size_bytes": 111520,
+        "last_updated": "2026-11-30T23:35:56.224983+00:00"
       },
       "2026": {
         "path": "data/tickers/GOOGL/GOOGL-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 104208,
-        "last_updated": "2026-11-28T23:36:04.876344+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 104437,
+        "last_updated": "2026-11-30T23:35:56.232624+00:00"
       }
     }
   },
@@ -894,183 +894,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:04.883202+00:00",
+    "last_updated": "2026-11-30T23:35:56.239371+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/HSBC/HSBC-2005.parquet",
         "min_date": "2005-01-03",
         "max_date": "2005-12-30",
         "row_count": 252,
-        "size_bytes": 103838,
-        "last_updated": "2026-11-28T23:36:04.891988+00:00"
+        "size_bytes": 103915,
+        "last_updated": "2026-11-30T23:35:56.247183+00:00"
       },
       "2006": {
         "path": "data/tickers/HSBC/HSBC-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 106742,
-        "last_updated": "2026-11-28T23:36:04.901615+00:00"
+        "size_bytes": 106783,
+        "last_updated": "2026-11-30T23:35:56.254895+00:00"
       },
       "2007": {
         "path": "data/tickers/HSBC/HSBC-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 107246,
-        "last_updated": "2026-11-28T23:36:04.909857+00:00"
+        "size_bytes": 107393,
+        "last_updated": "2026-11-30T23:35:56.262593+00:00"
       },
       "2008": {
         "path": "data/tickers/HSBC/HSBC-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 110550,
-        "last_updated": "2026-11-28T23:36:04.918425+00:00"
+        "size_bytes": 110571,
+        "last_updated": "2026-11-30T23:35:56.270519+00:00"
       },
       "2009": {
         "path": "data/tickers/HSBC/HSBC-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 110715,
-        "last_updated": "2026-11-28T23:36:04.926884+00:00"
+        "size_bytes": 110771,
+        "last_updated": "2026-11-30T23:35:56.278318+00:00"
       },
       "2010": {
         "path": "data/tickers/HSBC/HSBC-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 108168,
-        "last_updated": "2026-11-28T23:36:04.935554+00:00"
+        "size_bytes": 108113,
+        "last_updated": "2026-11-30T23:35:56.286110+00:00"
       },
       "2011": {
         "path": "data/tickers/HSBC/HSBC-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 109241,
-        "last_updated": "2026-11-28T23:36:04.944064+00:00"
+        "size_bytes": 109229,
+        "last_updated": "2026-11-30T23:35:56.293625+00:00"
       },
       "2012": {
         "path": "data/tickers/HSBC/HSBC-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 107803,
-        "last_updated": "2026-11-28T23:36:04.952282+00:00"
+        "size_bytes": 107767,
+        "last_updated": "2026-11-30T23:35:56.301200+00:00"
       },
       "2013": {
         "path": "data/tickers/HSBC/HSBC-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 106051,
-        "last_updated": "2026-11-28T23:36:04.960493+00:00"
+        "size_bytes": 106063,
+        "last_updated": "2026-11-30T23:35:56.308627+00:00"
       },
       "2014": {
         "path": "data/tickers/HSBC/HSBC-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 106341,
-        "last_updated": "2026-11-28T23:36:04.968664+00:00"
+        "size_bytes": 106369,
+        "last_updated": "2026-11-30T23:35:56.316120+00:00"
       },
       "2015": {
         "path": "data/tickers/HSBC/HSBC-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 106644,
-        "last_updated": "2026-11-28T23:36:04.976825+00:00"
+        "size_bytes": 106748,
+        "last_updated": "2026-11-30T23:35:56.323617+00:00"
       },
       "2016": {
         "path": "data/tickers/HSBC/HSBC-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 108036,
-        "last_updated": "2026-11-28T23:36:04.984952+00:00"
+        "size_bytes": 107974,
+        "last_updated": "2026-11-30T23:35:56.331280+00:00"
       },
       "2017": {
         "path": "data/tickers/HSBC/HSBC-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 102959,
-        "last_updated": "2026-11-28T23:36:04.993406+00:00"
+        "size_bytes": 102923,
+        "last_updated": "2026-11-30T23:35:56.338689+00:00"
       },
       "2018": {
         "path": "data/tickers/HSBC/HSBC-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 107579,
-        "last_updated": "2026-11-28T23:36:05.004612+00:00"
+        "size_bytes": 107562,
+        "last_updated": "2026-11-30T23:35:56.349068+00:00"
       },
       "2019": {
         "path": "data/tickers/HSBC/HSBC-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 104899,
-        "last_updated": "2026-11-28T23:36:05.012952+00:00"
+        "size_bytes": 104947,
+        "last_updated": "2026-11-30T23:35:56.356795+00:00"
       },
       "2020": {
         "path": "data/tickers/HSBC/HSBC-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 108417,
-        "last_updated": "2026-11-28T23:36:05.021139+00:00"
+        "size_bytes": 108416,
+        "last_updated": "2026-11-30T23:35:56.364417+00:00"
       },
       "2021": {
         "path": "data/tickers/HSBC/HSBC-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 105810,
-        "last_updated": "2026-11-28T23:36:05.029208+00:00"
+        "size_bytes": 105825,
+        "last_updated": "2026-11-30T23:35:56.371875+00:00"
       },
       "2022": {
         "path": "data/tickers/HSBC/HSBC-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 107157,
-        "last_updated": "2026-11-28T23:36:05.037384+00:00"
+        "size_bytes": 107136,
+        "last_updated": "2026-11-30T23:35:56.379521+00:00"
       },
       "2023": {
         "path": "data/tickers/HSBC/HSBC-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 105347,
-        "last_updated": "2026-11-28T23:36:05.045464+00:00"
+        "size_bytes": 105441,
+        "last_updated": "2026-11-30T23:35:56.387004+00:00"
       },
       "2024": {
         "path": "data/tickers/HSBC/HSBC-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 106697,
-        "last_updated": "2026-11-28T23:36:05.053727+00:00"
+        "size_bytes": 106768,
+        "last_updated": "2026-11-30T23:35:56.394524+00:00"
       },
       "2025": {
         "path": "data/tickers/HSBC/HSBC-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 109230,
-        "last_updated": "2026-11-28T23:36:05.061882+00:00"
+        "size_bytes": 109202,
+        "last_updated": "2026-11-30T23:35:56.402049+00:00"
       },
       "2026": {
         "path": "data/tickers/HSBC/HSBC-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 104119,
-        "last_updated": "2026-11-28T23:36:05.070278+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 104304,
+        "last_updated": "2026-11-30T23:35:56.409477+00:00"
       }
     }
   },
@@ -1097,7 +1097,7 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:05.076293+00:00",
+    "last_updated": "2026-11-30T23:35:56.415511+00:00",
     "files": {
       "2007": {
         "path": "data/tickers/MGK/MGK-2007.parquet",
@@ -1105,159 +1105,159 @@
         "max_date": "2007-12-31",
         "row_count": 3,
         "size_bytes": 40579,
-        "last_updated": "2026-11-28T23:36:05.083450+00:00"
+        "last_updated": "2026-11-30T23:35:56.421983+00:00"
       },
       "2008": {
         "path": "data/tickers/MGK/MGK-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 107326,
-        "last_updated": "2026-11-28T23:36:05.091769+00:00"
+        "size_bytes": 107335,
+        "last_updated": "2026-11-30T23:35:56.429640+00:00"
       },
       "2009": {
         "path": "data/tickers/MGK/MGK-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 107459,
-        "last_updated": "2026-11-28T23:36:05.100884+00:00"
+        "size_bytes": 107454,
+        "last_updated": "2026-11-30T23:35:56.437404+00:00"
       },
       "2010": {
         "path": "data/tickers/MGK/MGK-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 106978,
-        "last_updated": "2026-11-28T23:36:05.109198+00:00"
+        "size_bytes": 107010,
+        "last_updated": "2026-11-30T23:35:56.444885+00:00"
       },
       "2011": {
         "path": "data/tickers/MGK/MGK-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 105820,
-        "last_updated": "2026-11-28T23:36:05.117336+00:00"
+        "size_bytes": 105761,
+        "last_updated": "2026-11-30T23:35:56.452593+00:00"
       },
       "2012": {
         "path": "data/tickers/MGK/MGK-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 104793,
-        "last_updated": "2026-11-28T23:36:05.125486+00:00"
+        "size_bytes": 104777,
+        "last_updated": "2026-11-30T23:35:56.460171+00:00"
       },
       "2013": {
         "path": "data/tickers/MGK/MGK-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 105856,
-        "last_updated": "2026-11-28T23:36:05.133586+00:00"
+        "size_bytes": 105886,
+        "last_updated": "2026-11-30T23:35:56.467705+00:00"
       },
       "2014": {
         "path": "data/tickers/MGK/MGK-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 105746,
-        "last_updated": "2026-11-28T23:36:05.141700+00:00"
+        "size_bytes": 105752,
+        "last_updated": "2026-11-30T23:35:56.475515+00:00"
       },
       "2015": {
         "path": "data/tickers/MGK/MGK-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 107108,
-        "last_updated": "2026-11-28T23:36:05.149769+00:00"
+        "size_bytes": 107070,
+        "last_updated": "2026-11-30T23:35:56.482990+00:00"
       },
       "2016": {
         "path": "data/tickers/MGK/MGK-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 105118,
-        "last_updated": "2026-11-28T23:36:05.158059+00:00"
+        "size_bytes": 105153,
+        "last_updated": "2026-11-30T23:35:56.490841+00:00"
       },
       "2017": {
         "path": "data/tickers/MGK/MGK-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 104786,
-        "last_updated": "2026-11-28T23:36:05.166271+00:00"
+        "size_bytes": 104792,
+        "last_updated": "2026-11-30T23:35:56.498391+00:00"
       },
       "2018": {
         "path": "data/tickers/MGK/MGK-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 107116,
-        "last_updated": "2026-11-28T23:36:05.174475+00:00"
+        "size_bytes": 107070,
+        "last_updated": "2026-11-30T23:35:56.505926+00:00"
       },
       "2019": {
         "path": "data/tickers/MGK/MGK-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 108202,
-        "last_updated": "2026-11-28T23:36:05.182637+00:00"
+        "size_bytes": 108178,
+        "last_updated": "2026-11-30T23:35:56.513363+00:00"
       },
       "2020": {
         "path": "data/tickers/MGK/MGK-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 110233,
-        "last_updated": "2026-11-28T23:36:05.190759+00:00"
+        "size_bytes": 110316,
+        "last_updated": "2026-11-30T23:35:56.520859+00:00"
       },
       "2021": {
         "path": "data/tickers/MGK/MGK-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 108998,
-        "last_updated": "2026-11-28T23:36:05.199313+00:00"
+        "size_bytes": 109150,
+        "last_updated": "2026-11-30T23:35:56.528234+00:00"
       },
       "2022": {
         "path": "data/tickers/MGK/MGK-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 109920,
-        "last_updated": "2026-11-28T23:36:05.207809+00:00"
+        "size_bytes": 110010,
+        "last_updated": "2026-11-30T23:35:56.535659+00:00"
       },
       "2023": {
         "path": "data/tickers/MGK/MGK-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 108721,
-        "last_updated": "2026-11-28T23:36:05.215975+00:00"
+        "size_bytes": 108714,
+        "last_updated": "2026-11-30T23:35:56.543185+00:00"
       },
       "2024": {
         "path": "data/tickers/MGK/MGK-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 108819,
-        "last_updated": "2026-11-28T23:36:05.224236+00:00"
+        "size_bytes": 108740,
+        "last_updated": "2026-11-30T23:35:56.550737+00:00"
       },
       "2025": {
         "path": "data/tickers/MGK/MGK-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 109473,
-        "last_updated": "2026-11-28T23:36:05.232500+00:00"
+        "size_bytes": 109393,
+        "last_updated": "2026-11-30T23:35:56.558305+00:00"
       },
       "2026": {
         "path": "data/tickers/MGK/MGK-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 102637,
-        "last_updated": "2026-11-28T23:36:05.240727+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 102829,
+        "last_updated": "2026-11-30T23:35:56.565768+00:00"
       }
     }
   },
@@ -1286,183 +1286,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:05.247363+00:00",
+    "last_updated": "2026-11-30T23:35:56.572535+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/MSFT/MSFT-2005.parquet",
         "min_date": "2005-01-03",
         "max_date": "2005-12-30",
         "row_count": 252,
-        "size_bytes": 102169,
-        "last_updated": "2026-11-28T23:36:05.255684+00:00"
+        "size_bytes": 102100,
+        "last_updated": "2026-11-30T23:35:56.580400+00:00"
       },
       "2006": {
         "path": "data/tickers/MSFT/MSFT-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 103682,
-        "last_updated": "2026-11-28T23:36:05.263869+00:00"
+        "size_bytes": 103749,
+        "last_updated": "2026-11-30T23:35:56.588105+00:00"
       },
       "2007": {
         "path": "data/tickers/MSFT/MSFT-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 106086,
-        "last_updated": "2026-11-28T23:36:05.272073+00:00"
+        "size_bytes": 106139,
+        "last_updated": "2026-11-30T23:35:56.595820+00:00"
       },
       "2008": {
         "path": "data/tickers/MSFT/MSFT-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 109921,
-        "last_updated": "2026-11-28T23:36:05.280143+00:00"
+        "size_bytes": 109864,
+        "last_updated": "2026-11-30T23:35:56.603335+00:00"
       },
       "2009": {
         "path": "data/tickers/MSFT/MSFT-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 107183,
-        "last_updated": "2026-11-28T23:36:05.288315+00:00"
+        "size_bytes": 107129,
+        "last_updated": "2026-11-30T23:35:56.610747+00:00"
       },
       "2010": {
         "path": "data/tickers/MSFT/MSFT-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 106802,
-        "last_updated": "2026-11-28T23:36:05.296914+00:00"
+        "size_bytes": 106870,
+        "last_updated": "2026-11-30T23:35:56.618217+00:00"
       },
       "2011": {
         "path": "data/tickers/MSFT/MSFT-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 106041,
-        "last_updated": "2026-11-28T23:36:05.305750+00:00"
+        "size_bytes": 106009,
+        "last_updated": "2026-11-30T23:35:56.625723+00:00"
       },
       "2012": {
         "path": "data/tickers/MSFT/MSFT-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 105033,
-        "last_updated": "2026-11-28T23:36:05.313969+00:00"
+        "size_bytes": 104995,
+        "last_updated": "2026-11-30T23:35:56.633307+00:00"
       },
       "2013": {
         "path": "data/tickers/MSFT/MSFT-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 107262,
-        "last_updated": "2026-11-28T23:36:05.322122+00:00"
+        "size_bytes": 107326,
+        "last_updated": "2026-11-30T23:35:56.641136+00:00"
       },
       "2014": {
         "path": "data/tickers/MSFT/MSFT-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 107533,
-        "last_updated": "2026-11-28T23:36:05.330277+00:00"
+        "size_bytes": 107486,
+        "last_updated": "2026-11-30T23:35:56.648914+00:00"
       },
       "2015": {
         "path": "data/tickers/MSFT/MSFT-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 107506,
-        "last_updated": "2026-11-28T23:36:05.338383+00:00"
+        "size_bytes": 107569,
+        "last_updated": "2026-11-30T23:35:56.656678+00:00"
       },
       "2016": {
         "path": "data/tickers/MSFT/MSFT-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 106949,
-        "last_updated": "2026-11-28T23:36:05.346490+00:00"
+        "size_bytes": 106996,
+        "last_updated": "2026-11-30T23:35:56.664311+00:00"
       },
       "2017": {
         "path": "data/tickers/MSFT/MSFT-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 106726,
-        "last_updated": "2026-11-28T23:36:05.354658+00:00"
+        "size_bytes": 106724,
+        "last_updated": "2026-11-30T23:35:56.671921+00:00"
       },
       "2018": {
         "path": "data/tickers/MSFT/MSFT-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 109215,
-        "last_updated": "2026-11-28T23:36:05.362885+00:00"
+        "size_bytes": 109275,
+        "last_updated": "2026-11-30T23:35:56.679474+00:00"
       },
       "2019": {
         "path": "data/tickers/MSFT/MSFT-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 109475,
-        "last_updated": "2026-11-28T23:36:05.371023+00:00"
+        "size_bytes": 109526,
+        "last_updated": "2026-11-30T23:35:56.687032+00:00"
       },
       "2020": {
         "path": "data/tickers/MSFT/MSFT-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 111325,
-        "last_updated": "2026-11-28T23:36:05.379304+00:00"
+        "size_bytes": 111312,
+        "last_updated": "2026-11-30T23:35:56.694624+00:00"
       },
       "2021": {
         "path": "data/tickers/MSFT/MSFT-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 110586,
-        "last_updated": "2026-11-28T23:36:05.387440+00:00"
+        "size_bytes": 110602,
+        "last_updated": "2026-11-30T23:35:56.702136+00:00"
       },
       "2022": {
         "path": "data/tickers/MSFT/MSFT-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 110745,
-        "last_updated": "2026-11-28T23:36:05.395700+00:00"
+        "size_bytes": 110874,
+        "last_updated": "2026-11-30T23:35:56.709973+00:00"
       },
       "2023": {
         "path": "data/tickers/MSFT/MSFT-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 110388,
-        "last_updated": "2026-11-28T23:36:05.404658+00:00"
+        "size_bytes": 110437,
+        "last_updated": "2026-11-30T23:35:56.717639+00:00"
       },
       "2024": {
         "path": "data/tickers/MSFT/MSFT-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 109399,
-        "last_updated": "2026-11-28T23:36:05.413069+00:00"
+        "size_bytes": 109557,
+        "last_updated": "2026-11-30T23:35:56.725391+00:00"
       },
       "2025": {
         "path": "data/tickers/MSFT/MSFT-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 110614,
-        "last_updated": "2026-11-28T23:36:05.421419+00:00"
+        "size_bytes": 110700,
+        "last_updated": "2026-11-30T23:35:56.733119+00:00"
       },
       "2026": {
         "path": "data/tickers/MSFT/MSFT-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 105152,
-        "last_updated": "2026-11-28T23:36:05.429525+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 105322,
+        "last_updated": "2026-11-30T23:35:56.740750+00:00"
       }
     }
   },
@@ -1491,183 +1491,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:05.436355+00:00",
+    "last_updated": "2026-11-30T23:35:56.747486+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/NVDA/NVDA-2005.parquet",
         "min_date": "2005-01-03",
         "max_date": "2005-12-30",
         "row_count": 252,
-        "size_bytes": 104349,
-        "last_updated": "2026-11-28T23:36:05.445229+00:00"
+        "size_bytes": 104403,
+        "last_updated": "2026-11-30T23:35:56.755548+00:00"
       },
       "2006": {
         "path": "data/tickers/NVDA/NVDA-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 107788,
-        "last_updated": "2026-11-28T23:36:05.454209+00:00"
+        "size_bytes": 107767,
+        "last_updated": "2026-11-30T23:35:56.763339+00:00"
       },
       "2007": {
         "path": "data/tickers/NVDA/NVDA-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 107178,
-        "last_updated": "2026-11-28T23:36:05.463001+00:00"
+        "size_bytes": 107199,
+        "last_updated": "2026-11-30T23:35:56.770898+00:00"
       },
       "2008": {
         "path": "data/tickers/NVDA/NVDA-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 109146,
-        "last_updated": "2026-11-28T23:36:05.471729+00:00"
+        "size_bytes": 109157,
+        "last_updated": "2026-11-30T23:35:56.778642+00:00"
       },
       "2009": {
         "path": "data/tickers/NVDA/NVDA-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 106355,
-        "last_updated": "2026-11-28T23:36:05.480355+00:00"
+        "size_bytes": 106300,
+        "last_updated": "2026-11-30T23:35:56.786263+00:00"
       },
       "2010": {
         "path": "data/tickers/NVDA/NVDA-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 106075,
-        "last_updated": "2026-11-28T23:36:05.488700+00:00"
+        "size_bytes": 106044,
+        "last_updated": "2026-11-30T23:35:56.793720+00:00"
       },
       "2011": {
         "path": "data/tickers/NVDA/NVDA-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 105189,
-        "last_updated": "2026-11-28T23:36:05.499057+00:00"
+        "size_bytes": 105176,
+        "last_updated": "2026-11-30T23:35:56.801227+00:00"
       },
       "2012": {
         "path": "data/tickers/NVDA/NVDA-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 99481,
-        "last_updated": "2026-11-28T23:36:05.507409+00:00"
+        "size_bytes": 99439,
+        "last_updated": "2026-11-30T23:35:56.809052+00:00"
       },
       "2013": {
         "path": "data/tickers/NVDA/NVDA-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 99506,
-        "last_updated": "2026-11-28T23:36:05.515451+00:00"
+        "size_bytes": 99493,
+        "last_updated": "2026-11-30T23:35:56.816450+00:00"
       },
       "2014": {
         "path": "data/tickers/NVDA/NVDA-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 101950,
-        "last_updated": "2026-11-28T23:36:05.523634+00:00"
+        "size_bytes": 102011,
+        "last_updated": "2026-11-30T23:35:56.823879+00:00"
       },
       "2015": {
         "path": "data/tickers/NVDA/NVDA-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 104666,
-        "last_updated": "2026-11-28T23:36:05.531670+00:00"
+        "size_bytes": 104706,
+        "last_updated": "2026-11-30T23:35:56.831316+00:00"
       },
       "2016": {
         "path": "data/tickers/NVDA/NVDA-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 108349,
-        "last_updated": "2026-11-28T23:36:05.539842+00:00"
+        "size_bytes": 108345,
+        "last_updated": "2026-11-30T23:35:56.838939+00:00"
       },
       "2017": {
         "path": "data/tickers/NVDA/NVDA-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 110015,
-        "last_updated": "2026-11-28T23:36:05.548027+00:00"
+        "size_bytes": 110023,
+        "last_updated": "2026-11-30T23:35:56.846536+00:00"
       },
       "2018": {
         "path": "data/tickers/NVDA/NVDA-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 110535,
-        "last_updated": "2026-11-28T23:36:05.556251+00:00"
+        "size_bytes": 110500,
+        "last_updated": "2026-11-30T23:35:56.854236+00:00"
       },
       "2019": {
         "path": "data/tickers/NVDA/NVDA-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 110238,
-        "last_updated": "2026-11-28T23:36:05.564494+00:00"
+        "size_bytes": 110230,
+        "last_updated": "2026-11-30T23:35:56.861725+00:00"
       },
       "2020": {
         "path": "data/tickers/NVDA/NVDA-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 112335,
-        "last_updated": "2026-11-28T23:36:05.572693+00:00"
+        "size_bytes": 112345,
+        "last_updated": "2026-11-30T23:35:56.869244+00:00"
       },
       "2021": {
         "path": "data/tickers/NVDA/NVDA-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 111711,
-        "last_updated": "2026-11-28T23:36:05.580750+00:00"
+        "size_bytes": 111678,
+        "last_updated": "2026-11-30T23:35:56.876722+00:00"
       },
       "2022": {
         "path": "data/tickers/NVDA/NVDA-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 112393,
-        "last_updated": "2026-11-28T23:36:05.588966+00:00"
+        "size_bytes": 112308,
+        "last_updated": "2026-11-30T23:35:56.884409+00:00"
       },
       "2023": {
         "path": "data/tickers/NVDA/NVDA-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 111645,
-        "last_updated": "2026-11-28T23:36:05.599246+00:00"
+        "size_bytes": 111617,
+        "last_updated": "2026-11-30T23:35:56.891904+00:00"
       },
       "2024": {
         "path": "data/tickers/NVDA/NVDA-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 112665,
-        "last_updated": "2026-11-28T23:36:05.607548+00:00"
+        "size_bytes": 112636,
+        "last_updated": "2026-11-30T23:35:56.899348+00:00"
       },
       "2025": {
         "path": "data/tickers/NVDA/NVDA-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 111207,
-        "last_updated": "2026-11-28T23:36:05.615599+00:00"
+        "size_bytes": 111239,
+        "last_updated": "2026-11-30T23:35:56.906942+00:00"
       },
       "2026": {
         "path": "data/tickers/NVDA/NVDA-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 104291,
-        "last_updated": "2026-11-28T23:36:05.623543+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 104517,
+        "last_updated": "2026-11-30T23:35:56.914506+00:00"
       }
     }
   },
@@ -1696,183 +1696,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:05.630358+00:00",
+    "last_updated": "2026-11-30T23:35:56.921250+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/OEF/OEF-2005.parquet",
         "min_date": "2005-01-03",
         "max_date": "2005-12-30",
         "row_count": 252,
-        "size_bytes": 101117,
-        "last_updated": "2026-11-28T23:36:05.638984+00:00"
+        "size_bytes": 101073,
+        "last_updated": "2026-11-30T23:35:56.929287+00:00"
       },
       "2006": {
         "path": "data/tickers/OEF/OEF-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 103032,
-        "last_updated": "2026-11-28T23:36:05.647483+00:00"
+        "size_bytes": 103060,
+        "last_updated": "2026-11-30T23:35:56.936847+00:00"
       },
       "2007": {
         "path": "data/tickers/OEF/OEF-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 105635,
-        "last_updated": "2026-11-28T23:36:05.656191+00:00"
+        "size_bytes": 105742,
+        "last_updated": "2026-11-30T23:35:56.944329+00:00"
       },
       "2008": {
         "path": "data/tickers/OEF/OEF-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 109787,
-        "last_updated": "2026-11-28T23:36:05.664622+00:00"
+        "size_bytes": 109691,
+        "last_updated": "2026-11-30T23:35:56.951872+00:00"
       },
       "2009": {
         "path": "data/tickers/OEF/OEF-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 107992,
-        "last_updated": "2026-11-28T23:36:05.673411+00:00"
+        "size_bytes": 107927,
+        "last_updated": "2026-11-30T23:35:56.959291+00:00"
       },
       "2010": {
         "path": "data/tickers/OEF/OEF-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 106184,
-        "last_updated": "2026-11-28T23:36:05.682163+00:00"
+        "size_bytes": 106327,
+        "last_updated": "2026-11-30T23:35:56.966714+00:00"
       },
       "2011": {
         "path": "data/tickers/OEF/OEF-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 106649,
-        "last_updated": "2026-11-28T23:36:05.690728+00:00"
+        "size_bytes": 106646,
+        "last_updated": "2026-11-30T23:35:56.974105+00:00"
       },
       "2012": {
         "path": "data/tickers/OEF/OEF-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 105836,
-        "last_updated": "2026-11-28T23:36:05.702007+00:00"
+        "size_bytes": 105794,
+        "last_updated": "2026-11-30T23:35:56.981463+00:00"
       },
       "2013": {
         "path": "data/tickers/OEF/OEF-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 105868,
-        "last_updated": "2026-11-28T23:36:05.710547+00:00"
+        "size_bytes": 105910,
+        "last_updated": "2026-11-30T23:35:56.988846+00:00"
       },
       "2014": {
         "path": "data/tickers/OEF/OEF-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 106773,
-        "last_updated": "2026-11-28T23:36:05.719046+00:00"
+        "size_bytes": 106871,
+        "last_updated": "2026-11-30T23:35:56.996476+00:00"
       },
       "2015": {
         "path": "data/tickers/OEF/OEF-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 106188,
-        "last_updated": "2026-11-28T23:36:05.727397+00:00"
+        "size_bytes": 106319,
+        "last_updated": "2026-11-30T23:35:57.004090+00:00"
       },
       "2016": {
         "path": "data/tickers/OEF/OEF-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 105239,
-        "last_updated": "2026-11-28T23:36:05.735538+00:00"
+        "size_bytes": 105271,
+        "last_updated": "2026-11-30T23:35:57.011614+00:00"
       },
       "2017": {
         "path": "data/tickers/OEF/OEF-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 104528,
-        "last_updated": "2026-11-28T23:36:05.743799+00:00"
+        "size_bytes": 104655,
+        "last_updated": "2026-11-30T23:35:57.019489+00:00"
       },
       "2018": {
         "path": "data/tickers/OEF/OEF-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 107915,
-        "last_updated": "2026-11-28T23:36:05.752035+00:00"
+        "size_bytes": 107990,
+        "last_updated": "2026-11-30T23:35:57.027203+00:00"
       },
       "2019": {
         "path": "data/tickers/OEF/OEF-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 107552,
-        "last_updated": "2026-11-28T23:36:05.760489+00:00"
+        "size_bytes": 107527,
+        "last_updated": "2026-11-30T23:35:57.034790+00:00"
       },
       "2020": {
         "path": "data/tickers/OEF/OEF-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 109935,
-        "last_updated": "2026-11-28T23:36:05.768730+00:00"
+        "size_bytes": 109940,
+        "last_updated": "2026-11-30T23:35:57.042330+00:00"
       },
       "2021": {
         "path": "data/tickers/OEF/OEF-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 107986,
-        "last_updated": "2026-11-28T23:36:05.776975+00:00"
+        "size_bytes": 107967,
+        "last_updated": "2026-11-30T23:35:57.050113+00:00"
       },
       "2022": {
         "path": "data/tickers/OEF/OEF-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 109696,
-        "last_updated": "2026-11-28T23:36:05.785157+00:00"
+        "size_bytes": 109782,
+        "last_updated": "2026-11-30T23:35:57.057840+00:00"
       },
       "2023": {
         "path": "data/tickers/OEF/OEF-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 108517,
-        "last_updated": "2026-11-28T23:36:05.793215+00:00"
+        "size_bytes": 108397,
+        "last_updated": "2026-11-30T23:35:57.065444+00:00"
       },
       "2024": {
         "path": "data/tickers/OEF/OEF-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 108576,
-        "last_updated": "2026-11-28T23:36:05.803596+00:00"
+        "size_bytes": 108686,
+        "last_updated": "2026-11-30T23:35:57.073228+00:00"
       },
       "2025": {
         "path": "data/tickers/OEF/OEF-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 109329,
-        "last_updated": "2026-11-28T23:36:05.812038+00:00"
+        "size_bytes": 109279,
+        "last_updated": "2026-11-30T23:35:57.080943+00:00"
       },
       "2026": {
         "path": "data/tickers/OEF/OEF-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 102206,
-        "last_updated": "2026-11-28T23:36:05.820357+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 102354,
+        "last_updated": "2026-11-30T23:35:57.088368+00:00"
       }
     }
   },
@@ -1901,183 +1901,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:05.827172+00:00",
+    "last_updated": "2026-11-30T23:35:57.095166+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/QQQ/QQQ-2005.parquet",
         "min_date": "2005-01-03",
         "max_date": "2005-12-30",
         "row_count": 252,
-        "size_bytes": 103471,
-        "last_updated": "2026-11-28T23:36:05.835615+00:00"
+        "size_bytes": 103404,
+        "last_updated": "2026-11-30T23:35:57.102945+00:00"
       },
       "2006": {
         "path": "data/tickers/QQQ/QQQ-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 104629,
-        "last_updated": "2026-11-28T23:36:05.843926+00:00"
+        "size_bytes": 104621,
+        "last_updated": "2026-11-30T23:35:57.110783+00:00"
       },
       "2007": {
         "path": "data/tickers/QQQ/QQQ-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 106049,
-        "last_updated": "2026-11-28T23:36:05.852403+00:00"
+        "size_bytes": 106155,
+        "last_updated": "2026-11-30T23:35:57.118615+00:00"
       },
       "2008": {
         "path": "data/tickers/QQQ/QQQ-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 109626,
-        "last_updated": "2026-11-28T23:36:05.860746+00:00"
+        "size_bytes": 109623,
+        "last_updated": "2026-11-30T23:35:57.126418+00:00"
       },
       "2009": {
         "path": "data/tickers/QQQ/QQQ-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 108999,
-        "last_updated": "2026-11-28T23:36:05.868919+00:00"
+        "size_bytes": 109075,
+        "last_updated": "2026-11-30T23:35:57.134053+00:00"
       },
       "2010": {
         "path": "data/tickers/QQQ/QQQ-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 107883,
-        "last_updated": "2026-11-28T23:36:05.876940+00:00"
+        "size_bytes": 107854,
+        "last_updated": "2026-11-30T23:35:57.141827+00:00"
       },
       "2011": {
         "path": "data/tickers/QQQ/QQQ-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 107338,
-        "last_updated": "2026-11-28T23:36:05.885008+00:00"
+        "size_bytes": 107349,
+        "last_updated": "2026-11-30T23:35:57.149524+00:00"
       },
       "2012": {
         "path": "data/tickers/QQQ/QQQ-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 106511,
-        "last_updated": "2026-11-28T23:36:05.892990+00:00"
+        "size_bytes": 106573,
+        "last_updated": "2026-11-30T23:35:57.157217+00:00"
       },
       "2013": {
         "path": "data/tickers/QQQ/QQQ-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 106818,
-        "last_updated": "2026-11-28T23:36:05.903856+00:00"
+        "size_bytes": 106688,
+        "last_updated": "2026-11-30T23:35:57.164767+00:00"
       },
       "2014": {
         "path": "data/tickers/QQQ/QQQ-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 107467,
-        "last_updated": "2026-11-28T23:36:05.912262+00:00"
+        "size_bytes": 107530,
+        "last_updated": "2026-11-30T23:35:57.172543+00:00"
       },
       "2015": {
         "path": "data/tickers/QQQ/QQQ-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 108710,
-        "last_updated": "2026-11-28T23:36:05.920351+00:00"
+        "size_bytes": 108734,
+        "last_updated": "2026-11-30T23:35:57.180367+00:00"
       },
       "2016": {
         "path": "data/tickers/QQQ/QQQ-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 107277,
-        "last_updated": "2026-11-28T23:36:05.928521+00:00"
+        "size_bytes": 107333,
+        "last_updated": "2026-11-30T23:35:57.187927+00:00"
       },
       "2017": {
         "path": "data/tickers/QQQ/QQQ-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 107631,
-        "last_updated": "2026-11-28T23:36:05.936621+00:00"
+        "size_bytes": 107619,
+        "last_updated": "2026-11-30T23:35:57.195909+00:00"
       },
       "2018": {
         "path": "data/tickers/QQQ/QQQ-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 109329,
-        "last_updated": "2026-11-28T23:36:05.944947+00:00"
+        "size_bytes": 109405,
+        "last_updated": "2026-11-30T23:35:57.203972+00:00"
       },
       "2019": {
         "path": "data/tickers/QQQ/QQQ-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 108927,
-        "last_updated": "2026-11-28T23:36:05.953530+00:00"
+        "size_bytes": 108900,
+        "last_updated": "2026-11-30T23:35:57.212573+00:00"
       },
       "2020": {
         "path": "data/tickers/QQQ/QQQ-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 110951,
-        "last_updated": "2026-11-28T23:36:05.962140+00:00"
+        "size_bytes": 110690,
+        "last_updated": "2026-11-30T23:35:57.220491+00:00"
       },
       "2021": {
         "path": "data/tickers/QQQ/QQQ-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 109487,
-        "last_updated": "2026-11-28T23:36:05.970835+00:00"
+        "size_bytes": 109658,
+        "last_updated": "2026-11-30T23:35:57.228261+00:00"
       },
       "2022": {
         "path": "data/tickers/QQQ/QQQ-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 111078,
-        "last_updated": "2026-11-28T23:36:05.980670+00:00"
+        "size_bytes": 111126,
+        "last_updated": "2026-11-30T23:35:57.236001+00:00"
       },
       "2023": {
         "path": "data/tickers/QQQ/QQQ-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 109509,
-        "last_updated": "2026-11-28T23:36:05.989315+00:00"
+        "size_bytes": 109342,
+        "last_updated": "2026-11-30T23:35:57.243691+00:00"
       },
       "2024": {
         "path": "data/tickers/QQQ/QQQ-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 109705,
-        "last_updated": "2026-11-28T23:36:06.000289+00:00"
+        "size_bytes": 109795,
+        "last_updated": "2026-11-30T23:35:57.251467+00:00"
       },
       "2025": {
         "path": "data/tickers/QQQ/QQQ-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 109955,
-        "last_updated": "2026-11-28T23:36:06.009011+00:00"
+        "size_bytes": 109998,
+        "last_updated": "2026-11-30T23:35:57.259249+00:00"
       },
       "2026": {
         "path": "data/tickers/QQQ/QQQ-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 104173,
-        "last_updated": "2026-11-28T23:36:06.017256+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 104462,
+        "last_updated": "2026-11-30T23:35:57.266948+00:00"
       }
     }
   },
@@ -2091,63 +2091,63 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:06.020216+00:00",
+    "last_updated": "2026-11-30T23:35:57.269959+00:00",
     "files": {
       "2020": {
         "path": "data/tickers/QQQJ/QQQJ-2020.parquet",
         "min_date": "2020-10-13",
         "max_date": "2020-12-31",
         "row_count": 56,
-        "size_bytes": 56476,
-        "last_updated": "2026-11-28T23:36:06.027609+00:00"
+        "size_bytes": 56465,
+        "last_updated": "2026-11-30T23:35:57.277325+00:00"
       },
       "2021": {
         "path": "data/tickers/QQQJ/QQQJ-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 105232,
-        "last_updated": "2026-11-28T23:36:06.035816+00:00"
+        "size_bytes": 105237,
+        "last_updated": "2026-11-30T23:35:57.285350+00:00"
       },
       "2022": {
         "path": "data/tickers/QQQJ/QQQJ-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 109112,
-        "last_updated": "2026-11-28T23:36:06.044063+00:00"
+        "size_bytes": 109139,
+        "last_updated": "2026-11-30T23:35:57.293306+00:00"
       },
       "2023": {
         "path": "data/tickers/QQQJ/QQQJ-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 103637,
-        "last_updated": "2026-11-28T23:36:06.052292+00:00"
+        "size_bytes": 103628,
+        "last_updated": "2026-11-30T23:35:57.301427+00:00"
       },
       "2024": {
         "path": "data/tickers/QQQJ/QQQJ-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 103911,
-        "last_updated": "2026-11-28T23:36:06.060611+00:00"
+        "size_bytes": 103824,
+        "last_updated": "2026-11-30T23:35:57.309277+00:00"
       },
       "2025": {
         "path": "data/tickers/QQQJ/QQQJ-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 105642,
-        "last_updated": "2026-11-28T23:36:06.069029+00:00"
+        "size_bytes": 105661,
+        "last_updated": "2026-11-30T23:35:57.317010+00:00"
       },
       "2026": {
         "path": "data/tickers/QQQJ/QQQJ-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 100495,
-        "last_updated": "2026-11-28T23:36:06.077326+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 100687,
+        "last_updated": "2026-11-30T23:35:57.324641+00:00"
       }
     }
   },
@@ -2157,31 +2157,31 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:06.079332+00:00",
+    "last_updated": "2026-11-30T23:35:57.326633+00:00",
     "files": {
       "2024": {
         "path": "data/tickers/QTOP/QTOP-2024.parquet",
         "min_date": "2024-10-24",
         "max_date": "2024-12-31",
         "row_count": 47,
-        "size_bytes": 53830,
-        "last_updated": "2026-11-28T23:36:06.086771+00:00"
+        "size_bytes": 53828,
+        "last_updated": "2026-11-30T23:35:57.333607+00:00"
       },
       "2025": {
         "path": "data/tickers/QTOP/QTOP-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 106823,
-        "last_updated": "2026-11-28T23:36:06.096666+00:00"
+        "size_bytes": 106748,
+        "last_updated": "2026-11-30T23:35:57.341255+00:00"
       },
       "2026": {
         "path": "data/tickers/QTOP/QTOP-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 102545,
-        "last_updated": "2026-11-28T23:36:06.105738+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 102724,
+        "last_updated": "2026-11-30T23:35:57.348787+00:00"
       }
     }
   },
@@ -2210,183 +2210,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:06.112498+00:00",
+    "last_updated": "2026-11-30T23:35:57.355607+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/SPYM/SPYM-2005.parquet",
         "min_date": "2005-11-15",
         "max_date": "2005-12-30",
         "row_count": 32,
-        "size_bytes": 45762,
-        "last_updated": "2026-11-28T23:36:06.120453+00:00"
+        "size_bytes": 45752,
+        "last_updated": "2026-11-30T23:35:57.362664+00:00"
       },
       "2006": {
         "path": "data/tickers/SPYM/SPYM-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 86907,
-        "last_updated": "2026-11-28T23:36:06.129200+00:00"
+        "size_bytes": 86859,
+        "last_updated": "2026-11-30T23:35:57.370502+00:00"
       },
       "2007": {
         "path": "data/tickers/SPYM/SPYM-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 96244,
-        "last_updated": "2026-11-28T23:36:06.138103+00:00"
+        "size_bytes": 96234,
+        "last_updated": "2026-11-30T23:35:57.378277+00:00"
       },
       "2008": {
         "path": "data/tickers/SPYM/SPYM-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 105495,
-        "last_updated": "2026-11-28T23:36:06.147071+00:00"
+        "size_bytes": 105537,
+        "last_updated": "2026-11-30T23:35:57.386193+00:00"
       },
       "2009": {
         "path": "data/tickers/SPYM/SPYM-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 106208,
-        "last_updated": "2026-11-28T23:36:06.156084+00:00"
+        "size_bytes": 106242,
+        "last_updated": "2026-11-30T23:35:57.394105+00:00"
       },
       "2010": {
         "path": "data/tickers/SPYM/SPYM-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 105909,
-        "last_updated": "2026-11-28T23:36:06.164774+00:00"
+        "size_bytes": 105937,
+        "last_updated": "2026-11-30T23:35:57.401779+00:00"
       },
       "2011": {
         "path": "data/tickers/SPYM/SPYM-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 101628,
-        "last_updated": "2026-11-28T23:36:06.173351+00:00"
+        "size_bytes": 101547,
+        "last_updated": "2026-11-30T23:35:57.409389+00:00"
       },
       "2012": {
         "path": "data/tickers/SPYM/SPYM-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 99831,
-        "last_updated": "2026-11-28T23:36:06.181613+00:00"
+        "size_bytes": 99799,
+        "last_updated": "2026-11-30T23:35:57.416905+00:00"
       },
       "2013": {
         "path": "data/tickers/SPYM/SPYM-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 98885,
-        "last_updated": "2026-11-28T23:36:06.189930+00:00"
+        "size_bytes": 98886,
+        "last_updated": "2026-11-30T23:35:57.424404+00:00"
       },
       "2014": {
         "path": "data/tickers/SPYM/SPYM-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 97586,
-        "last_updated": "2026-11-28T23:36:06.200377+00:00"
+        "size_bytes": 97626,
+        "last_updated": "2026-11-30T23:35:57.431825+00:00"
       },
       "2015": {
         "path": "data/tickers/SPYM/SPYM-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 101999,
-        "last_updated": "2026-11-28T23:36:06.208694+00:00"
+        "size_bytes": 102017,
+        "last_updated": "2026-11-30T23:35:57.439247+00:00"
       },
       "2016": {
         "path": "data/tickers/SPYM/SPYM-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 105070,
-        "last_updated": "2026-11-28T23:36:06.216898+00:00"
+        "size_bytes": 105112,
+        "last_updated": "2026-11-30T23:35:57.446585+00:00"
       },
       "2017": {
         "path": "data/tickers/SPYM/SPYM-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 102833,
-        "last_updated": "2026-11-28T23:36:06.225339+00:00"
+        "size_bytes": 102826,
+        "last_updated": "2026-11-30T23:35:57.454105+00:00"
       },
       "2018": {
         "path": "data/tickers/SPYM/SPYM-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 104898,
-        "last_updated": "2026-11-28T23:36:06.233689+00:00"
+        "size_bytes": 104926,
+        "last_updated": "2026-11-30T23:35:57.461698+00:00"
       },
       "2019": {
         "path": "data/tickers/SPYM/SPYM-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 103789,
-        "last_updated": "2026-11-28T23:36:06.242093+00:00"
+        "size_bytes": 103823,
+        "last_updated": "2026-11-30T23:35:57.469375+00:00"
       },
       "2020": {
         "path": "data/tickers/SPYM/SPYM-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 109196,
-        "last_updated": "2026-11-28T23:36:06.250491+00:00"
+        "size_bytes": 109113,
+        "last_updated": "2026-11-30T23:35:57.477194+00:00"
       },
       "2021": {
         "path": "data/tickers/SPYM/SPYM-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 105329,
-        "last_updated": "2026-11-28T23:36:06.258759+00:00"
+        "size_bytes": 105363,
+        "last_updated": "2026-11-30T23:35:57.484779+00:00"
       },
       "2022": {
         "path": "data/tickers/SPYM/SPYM-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 108374,
-        "last_updated": "2026-11-28T23:36:06.267052+00:00"
+        "size_bytes": 108396,
+        "last_updated": "2026-11-30T23:35:57.492657+00:00"
       },
       "2023": {
         "path": "data/tickers/SPYM/SPYM-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 105362,
-        "last_updated": "2026-11-28T23:36:06.275252+00:00"
+        "size_bytes": 105321,
+        "last_updated": "2026-11-30T23:35:57.500378+00:00"
       },
       "2024": {
         "path": "data/tickers/SPYM/SPYM-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 107397,
-        "last_updated": "2026-11-28T23:36:06.283640+00:00"
+        "size_bytes": 107461,
+        "last_updated": "2026-11-30T23:35:57.508074+00:00"
       },
       "2025": {
         "path": "data/tickers/SPYM/SPYM-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 106928,
-        "last_updated": "2026-11-28T23:36:06.291777+00:00"
+        "size_bytes": 106877,
+        "last_updated": "2026-11-30T23:35:57.515718+00:00"
       },
       "2026": {
         "path": "data/tickers/SPYM/SPYM-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 100986,
-        "last_updated": "2026-11-28T23:36:06.302585+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 101273,
+        "last_updated": "2026-11-30T23:35:57.523432+00:00"
       }
     }
   },
@@ -2396,31 +2396,31 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:06.304567+00:00",
+    "last_updated": "2026-11-30T23:35:57.525472+00:00",
     "files": {
       "2024": {
         "path": "data/tickers/TOPT/TOPT-2024.parquet",
         "min_date": "2024-10-24",
         "max_date": "2024-12-31",
         "row_count": 47,
-        "size_bytes": 53438,
-        "last_updated": "2026-11-28T23:36:06.311847+00:00"
+        "size_bytes": 53434,
+        "last_updated": "2026-11-30T23:35:57.532263+00:00"
       },
       "2025": {
         "path": "data/tickers/TOPT/TOPT-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 105518,
-        "last_updated": "2026-11-28T23:36:06.319884+00:00"
+        "size_bytes": 105468,
+        "last_updated": "2026-11-30T23:35:57.539910+00:00"
       },
       "2026": {
         "path": "data/tickers/TOPT/TOPT-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 98751,
-        "last_updated": "2026-11-28T23:36:06.327619+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 98918,
+        "last_updated": "2026-11-30T23:35:57.547347+00:00"
       }
     }
   },
@@ -2444,7 +2444,7 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:06.332807+00:00",
+    "last_updated": "2026-11-30T23:35:57.552885+00:00",
     "files": {
       "2010": {
         "path": "data/tickers/TSLA/TSLA-2010.parquet",
@@ -2452,7 +2452,7 @@
         "max_date": "2010-12-31",
         "row_count": 130,
         "size_bytes": 74497,
-        "last_updated": "2026-11-28T23:36:06.340782+00:00"
+        "last_updated": "2026-11-30T23:35:57.560434+00:00"
       },
       "2011": {
         "path": "data/tickers/TSLA/TSLA-2011.parquet",
@@ -2460,7 +2460,7 @@
         "max_date": "2011-12-30",
         "row_count": 252,
         "size_bytes": 100535,
-        "last_updated": "2026-11-28T23:36:06.349133+00:00"
+        "last_updated": "2026-11-30T23:35:57.568311+00:00"
       },
       "2012": {
         "path": "data/tickers/TSLA/TSLA-2012.parquet",
@@ -2468,7 +2468,7 @@
         "max_date": "2012-12-31",
         "row_count": 250,
         "size_bytes": 100434,
-        "last_updated": "2026-11-28T23:36:06.357456+00:00"
+        "last_updated": "2026-11-30T23:35:57.576405+00:00"
       },
       "2013": {
         "path": "data/tickers/TSLA/TSLA-2013.parquet",
@@ -2476,7 +2476,7 @@
         "max_date": "2013-12-31",
         "row_count": 252,
         "size_bytes": 108409,
-        "last_updated": "2026-11-28T23:36:06.365902+00:00"
+        "last_updated": "2026-11-30T23:35:57.584715+00:00"
       },
       "2014": {
         "path": "data/tickers/TSLA/TSLA-2014.parquet",
@@ -2484,7 +2484,7 @@
         "max_date": "2014-12-31",
         "row_count": 252,
         "size_bytes": 107452,
-        "last_updated": "2026-11-28T23:36:06.374412+00:00"
+        "last_updated": "2026-11-30T23:35:57.592625+00:00"
       },
       "2015": {
         "path": "data/tickers/TSLA/TSLA-2015.parquet",
@@ -2492,7 +2492,7 @@
         "max_date": "2015-12-31",
         "row_count": 252,
         "size_bytes": 106959,
-        "last_updated": "2026-11-28T23:36:06.382988+00:00"
+        "last_updated": "2026-11-30T23:35:57.600560+00:00"
       },
       "2016": {
         "path": "data/tickers/TSLA/TSLA-2016.parquet",
@@ -2500,7 +2500,7 @@
         "max_date": "2016-12-30",
         "row_count": 252,
         "size_bytes": 107128,
-        "last_updated": "2026-11-28T23:36:06.391552+00:00"
+        "last_updated": "2026-11-30T23:35:57.608379+00:00"
       },
       "2017": {
         "path": "data/tickers/TSLA/TSLA-2017.parquet",
@@ -2508,7 +2508,7 @@
         "max_date": "2017-12-29",
         "row_count": 251,
         "size_bytes": 106506,
-        "last_updated": "2026-11-28T23:36:06.402923+00:00"
+        "last_updated": "2026-11-30T23:35:57.616044+00:00"
       },
       "2018": {
         "path": "data/tickers/TSLA/TSLA-2018.parquet",
@@ -2516,7 +2516,7 @@
         "max_date": "2018-12-31",
         "row_count": 251,
         "size_bytes": 107993,
-        "last_updated": "2026-11-28T23:36:06.411718+00:00"
+        "last_updated": "2026-11-30T23:35:57.623757+00:00"
       },
       "2019": {
         "path": "data/tickers/TSLA/TSLA-2019.parquet",
@@ -2524,7 +2524,7 @@
         "max_date": "2019-12-31",
         "row_count": 252,
         "size_bytes": 108446,
-        "last_updated": "2026-11-28T23:36:06.420438+00:00"
+        "last_updated": "2026-11-30T23:35:57.631562+00:00"
       },
       "2020": {
         "path": "data/tickers/TSLA/TSLA-2020.parquet",
@@ -2532,7 +2532,7 @@
         "max_date": "2020-12-31",
         "row_count": 253,
         "size_bytes": 110367,
-        "last_updated": "2026-11-28T23:36:06.429252+00:00"
+        "last_updated": "2026-11-30T23:35:57.639971+00:00"
       },
       "2021": {
         "path": "data/tickers/TSLA/TSLA-2021.parquet",
@@ -2540,7 +2540,7 @@
         "max_date": "2021-12-31",
         "row_count": 252,
         "size_bytes": 107654,
-        "last_updated": "2026-11-28T23:36:06.438068+00:00"
+        "last_updated": "2026-11-30T23:35:57.648864+00:00"
       },
       "2022": {
         "path": "data/tickers/TSLA/TSLA-2022.parquet",
@@ -2548,7 +2548,7 @@
         "max_date": "2022-12-30",
         "row_count": 251,
         "size_bytes": 107739,
-        "last_updated": "2026-11-28T23:36:06.446774+00:00"
+        "last_updated": "2026-11-30T23:35:57.656597+00:00"
       },
       "2023": {
         "path": "data/tickers/TSLA/TSLA-2023.parquet",
@@ -2556,7 +2556,7 @@
         "max_date": "2023-12-29",
         "row_count": 250,
         "size_bytes": 105839,
-        "last_updated": "2026-11-28T23:36:06.455688+00:00"
+        "last_updated": "2026-11-30T23:35:57.664344+00:00"
       },
       "2024": {
         "path": "data/tickers/TSLA/TSLA-2024.parquet",
@@ -2564,7 +2564,7 @@
         "max_date": "2024-12-31",
         "row_count": 252,
         "size_bytes": 106093,
-        "last_updated": "2026-11-28T23:36:06.464531+00:00"
+        "last_updated": "2026-11-30T23:35:57.672177+00:00"
       },
       "2025": {
         "path": "data/tickers/TSLA/TSLA-2025.parquet",
@@ -2572,15 +2572,15 @@
         "max_date": "2025-12-31",
         "row_count": 250,
         "size_bytes": 105712,
-        "last_updated": "2026-11-28T23:36:06.473255+00:00"
+        "last_updated": "2026-11-30T23:35:57.679595+00:00"
       },
       "2026": {
         "path": "data/tickers/TSLA/TSLA-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 98946,
-        "last_updated": "2026-11-28T23:36:06.481493+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 99147,
+        "last_updated": "2026-11-30T23:35:57.686929+00:00"
       }
     }
   },
@@ -2609,183 +2609,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:06.488095+00:00",
+    "last_updated": "2026-11-30T23:35:57.693594+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/VGT/VGT-2005.parquet",
         "min_date": "2005-01-03",
         "max_date": "2005-12-30",
         "row_count": 252,
-        "size_bytes": 100475,
-        "last_updated": "2026-11-28T23:36:06.498568+00:00"
+        "size_bytes": 100531,
+        "last_updated": "2026-11-30T23:35:57.701256+00:00"
       },
       "2006": {
         "path": "data/tickers/VGT/VGT-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 102784,
-        "last_updated": "2026-11-28T23:36:06.506989+00:00"
+        "size_bytes": 102791,
+        "last_updated": "2026-11-30T23:35:57.709078+00:00"
       },
       "2007": {
         "path": "data/tickers/VGT/VGT-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 105689,
-        "last_updated": "2026-11-28T23:36:06.515233+00:00"
+        "size_bytes": 105693,
+        "last_updated": "2026-11-30T23:35:57.716978+00:00"
       },
       "2008": {
         "path": "data/tickers/VGT/VGT-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 107384,
-        "last_updated": "2026-11-28T23:36:06.523416+00:00"
+        "size_bytes": 107400,
+        "last_updated": "2026-11-30T23:35:57.724563+00:00"
       },
       "2009": {
         "path": "data/tickers/VGT/VGT-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 107525,
-        "last_updated": "2026-11-28T23:36:06.531644+00:00"
+        "size_bytes": 107472,
+        "last_updated": "2026-11-30T23:35:57.732038+00:00"
       },
       "2010": {
         "path": "data/tickers/VGT/VGT-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 104972,
-        "last_updated": "2026-11-28T23:36:06.539927+00:00"
+        "size_bytes": 104999,
+        "last_updated": "2026-11-30T23:35:57.739457+00:00"
       },
       "2011": {
         "path": "data/tickers/VGT/VGT-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 104064,
-        "last_updated": "2026-11-28T23:36:06.548281+00:00"
+        "size_bytes": 104020,
+        "last_updated": "2026-11-30T23:35:57.746868+00:00"
       },
       "2012": {
         "path": "data/tickers/VGT/VGT-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 103859,
-        "last_updated": "2026-11-28T23:36:06.556834+00:00"
+        "size_bytes": 103917,
+        "last_updated": "2026-11-30T23:35:57.754271+00:00"
       },
       "2013": {
         "path": "data/tickers/VGT/VGT-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 105928,
-        "last_updated": "2026-11-28T23:36:06.565055+00:00"
+        "size_bytes": 105983,
+        "last_updated": "2026-11-30T23:35:57.761710+00:00"
       },
       "2014": {
         "path": "data/tickers/VGT/VGT-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 104950,
-        "last_updated": "2026-11-28T23:36:06.573357+00:00"
+        "size_bytes": 104896,
+        "last_updated": "2026-11-30T23:35:57.769301+00:00"
       },
       "2015": {
         "path": "data/tickers/VGT/VGT-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 107129,
-        "last_updated": "2026-11-28T23:36:06.581550+00:00"
+        "size_bytes": 107042,
+        "last_updated": "2026-11-30T23:35:57.776944+00:00"
       },
       "2016": {
         "path": "data/tickers/VGT/VGT-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 106888,
-        "last_updated": "2026-11-28T23:36:06.589684+00:00"
+        "size_bytes": 106934,
+        "last_updated": "2026-11-30T23:35:57.784439+00:00"
       },
       "2017": {
         "path": "data/tickers/VGT/VGT-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 107391,
-        "last_updated": "2026-11-28T23:36:06.599842+00:00"
+        "size_bytes": 107429,
+        "last_updated": "2026-11-30T23:35:57.791995+00:00"
       },
       "2018": {
         "path": "data/tickers/VGT/VGT-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 108821,
-        "last_updated": "2026-11-28T23:36:06.608061+00:00"
+        "size_bytes": 108912,
+        "last_updated": "2026-11-30T23:35:57.799494+00:00"
       },
       "2019": {
         "path": "data/tickers/VGT/VGT-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 109469,
-        "last_updated": "2026-11-28T23:36:06.616177+00:00"
+        "size_bytes": 109460,
+        "last_updated": "2026-11-30T23:35:57.807051+00:00"
       },
       "2020": {
         "path": "data/tickers/VGT/VGT-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 111095,
-        "last_updated": "2026-11-28T23:36:06.624316+00:00"
+        "size_bytes": 111132,
+        "last_updated": "2026-11-30T23:35:57.814570+00:00"
       },
       "2021": {
         "path": "data/tickers/VGT/VGT-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 109376,
-        "last_updated": "2026-11-28T23:36:06.632380+00:00"
+        "size_bytes": 109389,
+        "last_updated": "2026-11-30T23:35:57.822116+00:00"
       },
       "2022": {
         "path": "data/tickers/VGT/VGT-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 110355,
-        "last_updated": "2026-11-28T23:36:06.640401+00:00"
+        "size_bytes": 110390,
+        "last_updated": "2026-11-30T23:35:57.829518+00:00"
       },
       "2023": {
         "path": "data/tickers/VGT/VGT-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 109329,
-        "last_updated": "2026-11-28T23:36:06.648529+00:00"
+        "size_bytes": 109380,
+        "last_updated": "2026-11-30T23:35:57.836973+00:00"
       },
       "2024": {
         "path": "data/tickers/VGT/VGT-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 110078,
-        "last_updated": "2026-11-28T23:36:06.656745+00:00"
+        "size_bytes": 109879,
+        "last_updated": "2026-11-30T23:35:57.844434+00:00"
       },
       "2025": {
         "path": "data/tickers/VGT/VGT-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 109869,
-        "last_updated": "2026-11-28T23:36:06.664921+00:00"
+        "size_bytes": 109833,
+        "last_updated": "2026-11-30T23:35:57.851856+00:00"
       },
       "2026": {
         "path": "data/tickers/VGT/VGT-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 103952,
-        "last_updated": "2026-11-28T23:36:06.672992+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 104130,
+        "last_updated": "2026-11-30T23:35:57.859249+00:00"
       }
     }
   },
@@ -2814,183 +2814,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:06.679658+00:00",
+    "last_updated": "2026-11-30T23:35:57.866015+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/VTI/VTI-2005.parquet",
         "min_date": "2005-01-03",
         "max_date": "2005-12-30",
         "row_count": 252,
-        "size_bytes": 104848,
-        "last_updated": "2026-11-28T23:36:06.687839+00:00"
+        "size_bytes": 104902,
+        "last_updated": "2026-11-30T23:35:57.873832+00:00"
       },
       "2006": {
         "path": "data/tickers/VTI/VTI-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 105626,
-        "last_updated": "2026-11-28T23:36:06.698013+00:00"
+        "size_bytes": 105590,
+        "last_updated": "2026-11-30T23:35:57.881287+00:00"
       },
       "2007": {
         "path": "data/tickers/VTI/VTI-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 107438,
-        "last_updated": "2026-11-28T23:36:06.706779+00:00"
+        "size_bytes": 107307,
+        "last_updated": "2026-11-30T23:35:57.888723+00:00"
       },
       "2008": {
         "path": "data/tickers/VTI/VTI-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 109711,
-        "last_updated": "2026-11-28T23:36:06.714913+00:00"
+        "size_bytes": 109793,
+        "last_updated": "2026-11-30T23:35:57.896382+00:00"
       },
       "2009": {
         "path": "data/tickers/VTI/VTI-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 108810,
-        "last_updated": "2026-11-28T23:36:06.722969+00:00"
+        "size_bytes": 108834,
+        "last_updated": "2026-11-30T23:35:57.904023+00:00"
       },
       "2010": {
         "path": "data/tickers/VTI/VTI-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 107329,
-        "last_updated": "2026-11-28T23:36:06.731047+00:00"
+        "size_bytes": 107255,
+        "last_updated": "2026-11-30T23:35:57.911507+00:00"
       },
       "2011": {
         "path": "data/tickers/VTI/VTI-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 107991,
-        "last_updated": "2026-11-28T23:36:06.739081+00:00"
+        "size_bytes": 108010,
+        "last_updated": "2026-11-30T23:35:57.918969+00:00"
       },
       "2012": {
         "path": "data/tickers/VTI/VTI-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 106471,
-        "last_updated": "2026-11-28T23:36:06.747211+00:00"
+        "size_bytes": 106428,
+        "last_updated": "2026-11-30T23:35:57.926353+00:00"
       },
       "2013": {
         "path": "data/tickers/VTI/VTI-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 106588,
-        "last_updated": "2026-11-28T23:36:06.755276+00:00"
+        "size_bytes": 106542,
+        "last_updated": "2026-11-30T23:35:57.933787+00:00"
       },
       "2014": {
         "path": "data/tickers/VTI/VTI-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 106572,
-        "last_updated": "2026-11-28T23:36:06.763474+00:00"
+        "size_bytes": 106684,
+        "last_updated": "2026-11-30T23:35:57.941256+00:00"
       },
       "2015": {
         "path": "data/tickers/VTI/VTI-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 105796,
-        "last_updated": "2026-11-28T23:36:06.771559+00:00"
+        "size_bytes": 105688,
+        "last_updated": "2026-11-30T23:35:57.948577+00:00"
       },
       "2016": {
         "path": "data/tickers/VTI/VTI-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 107789,
-        "last_updated": "2026-11-28T23:36:06.779651+00:00"
+        "size_bytes": 107792,
+        "last_updated": "2026-11-30T23:35:57.956268+00:00"
       },
       "2017": {
         "path": "data/tickers/VTI/VTI-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 105805,
-        "last_updated": "2026-11-28T23:36:06.787832+00:00"
+        "size_bytes": 105932,
+        "last_updated": "2026-11-30T23:35:57.963667+00:00"
       },
       "2018": {
         "path": "data/tickers/VTI/VTI-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 107370,
-        "last_updated": "2026-11-28T23:36:06.797896+00:00"
+        "size_bytes": 107438,
+        "last_updated": "2026-11-30T23:35:57.971046+00:00"
       },
       "2019": {
         "path": "data/tickers/VTI/VTI-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 107660,
-        "last_updated": "2026-11-28T23:36:06.806138+00:00"
+        "size_bytes": 107489,
+        "last_updated": "2026-11-30T23:35:57.978458+00:00"
       },
       "2020": {
         "path": "data/tickers/VTI/VTI-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 111040,
-        "last_updated": "2026-11-28T23:36:06.814152+00:00"
+        "size_bytes": 110978,
+        "last_updated": "2026-11-30T23:35:57.985863+00:00"
       },
       "2021": {
         "path": "data/tickers/VTI/VTI-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 108481,
-        "last_updated": "2026-11-28T23:36:06.822162+00:00"
+        "size_bytes": 108539,
+        "last_updated": "2026-11-30T23:35:57.993223+00:00"
       },
       "2022": {
         "path": "data/tickers/VTI/VTI-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 110021,
-        "last_updated": "2026-11-28T23:36:06.830172+00:00"
+        "size_bytes": 109950,
+        "last_updated": "2026-11-30T23:35:58.000601+00:00"
       },
       "2023": {
         "path": "data/tickers/VTI/VTI-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 107955,
-        "last_updated": "2026-11-28T23:36:06.838144+00:00"
+        "size_bytes": 107869,
+        "last_updated": "2026-11-30T23:35:58.008006+00:00"
       },
       "2024": {
         "path": "data/tickers/VTI/VTI-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 108020,
-        "last_updated": "2026-11-28T23:36:06.846099+00:00"
+        "size_bytes": 107990,
+        "last_updated": "2026-11-30T23:35:58.015336+00:00"
       },
       "2025": {
         "path": "data/tickers/VTI/VTI-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 109037,
-        "last_updated": "2026-11-28T23:36:06.854168+00:00"
+        "size_bytes": 109080,
+        "last_updated": "2026-11-30T23:35:58.023046+00:00"
       },
       "2026": {
         "path": "data/tickers/VTI/VTI-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 101922,
-        "last_updated": "2026-11-28T23:36:06.862142+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 102114,
+        "last_updated": "2026-11-30T23:35:58.030420+00:00"
       }
     }
   },
@@ -3019,183 +3019,183 @@
       2025,
       2026
     ],
-    "last_updated": "2026-11-28T23:36:06.868673+00:00",
+    "last_updated": "2026-11-30T23:35:58.037154+00:00",
     "files": {
       "2005": {
         "path": "data/tickers/XLG/XLG-2005.parquet",
         "min_date": "2005-05-10",
         "max_date": "2005-12-30",
         "row_count": 164,
-        "size_bytes": 81720,
-        "last_updated": "2026-11-28T23:36:06.876540+00:00"
+        "size_bytes": 81687,
+        "last_updated": "2026-11-30T23:35:58.044660+00:00"
       },
       "2006": {
         "path": "data/tickers/XLG/XLG-2006.parquet",
         "min_date": "2006-01-03",
         "max_date": "2006-12-29",
         "row_count": 251,
-        "size_bytes": 105145,
-        "last_updated": "2026-11-28T23:36:06.884643+00:00"
+        "size_bytes": 105049,
+        "last_updated": "2026-11-30T23:35:58.052291+00:00"
       },
       "2007": {
         "path": "data/tickers/XLG/XLG-2007.parquet",
         "min_date": "2007-01-03",
         "max_date": "2007-12-31",
         "row_count": 251,
-        "size_bytes": 104880,
-        "last_updated": "2026-11-28T23:36:06.892724+00:00"
+        "size_bytes": 105002,
+        "last_updated": "2026-11-30T23:35:58.059819+00:00"
       },
       "2008": {
         "path": "data/tickers/XLG/XLG-2008.parquet",
         "min_date": "2008-01-02",
         "max_date": "2008-12-31",
         "row_count": 253,
-        "size_bytes": 108989,
-        "last_updated": "2026-11-28T23:36:06.903279+00:00"
+        "size_bytes": 108986,
+        "last_updated": "2026-11-30T23:35:58.067607+00:00"
       },
       "2009": {
         "path": "data/tickers/XLG/XLG-2009.parquet",
         "min_date": "2009-01-02",
         "max_date": "2009-12-31",
         "row_count": 252,
-        "size_bytes": 108832,
-        "last_updated": "2026-11-28T23:36:06.911429+00:00"
+        "size_bytes": 108815,
+        "last_updated": "2026-11-30T23:35:58.075761+00:00"
       },
       "2010": {
         "path": "data/tickers/XLG/XLG-2010.parquet",
         "min_date": "2010-01-04",
         "max_date": "2010-12-31",
         "row_count": 252,
-        "size_bytes": 105769,
-        "last_updated": "2026-11-28T23:36:06.919459+00:00"
+        "size_bytes": 105790,
+        "last_updated": "2026-11-30T23:35:58.083410+00:00"
       },
       "2011": {
         "path": "data/tickers/XLG/XLG-2011.parquet",
         "min_date": "2011-01-03",
         "max_date": "2011-12-30",
         "row_count": 252,
-        "size_bytes": 107389,
-        "last_updated": "2026-11-28T23:36:06.927480+00:00"
+        "size_bytes": 107361,
+        "last_updated": "2026-11-30T23:35:58.091049+00:00"
       },
       "2012": {
         "path": "data/tickers/XLG/XLG-2012.parquet",
         "min_date": "2012-01-03",
         "max_date": "2012-12-31",
         "row_count": 250,
-        "size_bytes": 106630,
-        "last_updated": "2026-11-28T23:36:06.935448+00:00"
+        "size_bytes": 106684,
+        "last_updated": "2026-11-30T23:35:58.098961+00:00"
       },
       "2013": {
         "path": "data/tickers/XLG/XLG-2013.parquet",
         "min_date": "2013-01-02",
         "max_date": "2013-12-31",
         "row_count": 252,
-        "size_bytes": 106297,
-        "last_updated": "2026-11-28T23:36:06.943407+00:00"
+        "size_bytes": 106387,
+        "last_updated": "2026-11-30T23:35:58.106675+00:00"
       },
       "2014": {
         "path": "data/tickers/XLG/XLG-2014.parquet",
         "min_date": "2014-01-02",
         "max_date": "2014-12-31",
         "row_count": 252,
-        "size_bytes": 107276,
-        "last_updated": "2026-11-28T23:36:06.951344+00:00"
+        "size_bytes": 107290,
+        "last_updated": "2026-11-30T23:35:58.114478+00:00"
       },
       "2015": {
         "path": "data/tickers/XLG/XLG-2015.parquet",
         "min_date": "2015-01-02",
         "max_date": "2015-12-31",
         "row_count": 252,
-        "size_bytes": 106078,
-        "last_updated": "2026-11-28T23:36:06.963190+00:00"
+        "size_bytes": 106106,
+        "last_updated": "2026-11-30T23:35:58.122188+00:00"
       },
       "2016": {
         "path": "data/tickers/XLG/XLG-2016.parquet",
         "min_date": "2016-01-04",
         "max_date": "2016-12-30",
         "row_count": 252,
-        "size_bytes": 105892,
-        "last_updated": "2026-11-28T23:36:06.971558+00:00"
+        "size_bytes": 105860,
+        "last_updated": "2026-11-30T23:35:58.129840+00:00"
       },
       "2017": {
         "path": "data/tickers/XLG/XLG-2017.parquet",
         "min_date": "2017-01-03",
         "max_date": "2017-12-29",
         "row_count": 251,
-        "size_bytes": 106068,
-        "last_updated": "2026-11-28T23:36:06.984413+00:00"
+        "size_bytes": 105994,
+        "last_updated": "2026-11-30T23:35:58.137416+00:00"
       },
       "2018": {
         "path": "data/tickers/XLG/XLG-2018.parquet",
         "min_date": "2018-01-02",
         "max_date": "2018-12-31",
         "row_count": 251,
-        "size_bytes": 107204,
-        "last_updated": "2026-11-28T23:36:06.992778+00:00"
+        "size_bytes": 107162,
+        "last_updated": "2026-11-30T23:35:58.145045+00:00"
       },
       "2019": {
         "path": "data/tickers/XLG/XLG-2019.parquet",
         "min_date": "2019-01-02",
         "max_date": "2019-12-31",
         "row_count": 252,
-        "size_bytes": 107488,
-        "last_updated": "2026-11-28T23:36:07.003499+00:00"
+        "size_bytes": 107483,
+        "last_updated": "2026-11-30T23:35:58.152700+00:00"
       },
       "2020": {
         "path": "data/tickers/XLG/XLG-2020.parquet",
         "min_date": "2020-01-02",
         "max_date": "2020-12-31",
         "row_count": 253,
-        "size_bytes": 110090,
-        "last_updated": "2026-11-28T23:36:07.011890+00:00"
+        "size_bytes": 110101,
+        "last_updated": "2026-11-30T23:35:58.160594+00:00"
       },
       "2021": {
         "path": "data/tickers/XLG/XLG-2021.parquet",
         "min_date": "2021-01-04",
         "max_date": "2021-12-31",
         "row_count": 252,
-        "size_bytes": 107646,
-        "last_updated": "2026-11-28T23:36:07.020344+00:00"
+        "size_bytes": 107752,
+        "last_updated": "2026-11-30T23:35:58.168254+00:00"
       },
       "2022": {
         "path": "data/tickers/XLG/XLG-2022.parquet",
         "min_date": "2022-01-03",
         "max_date": "2022-12-30",
         "row_count": 251,
-        "size_bytes": 109785,
-        "last_updated": "2026-11-28T23:36:07.028513+00:00"
+        "size_bytes": 109765,
+        "last_updated": "2026-11-30T23:35:58.175920+00:00"
       },
       "2023": {
         "path": "data/tickers/XLG/XLG-2023.parquet",
         "min_date": "2023-01-03",
         "max_date": "2023-12-29",
         "row_count": 250,
-        "size_bytes": 105891,
-        "last_updated": "2026-11-28T23:36:07.036605+00:00"
+        "size_bytes": 105804,
+        "last_updated": "2026-11-30T23:35:58.183571+00:00"
       },
       "2024": {
         "path": "data/tickers/XLG/XLG-2024.parquet",
         "min_date": "2024-01-02",
         "max_date": "2024-12-31",
         "row_count": 252,
-        "size_bytes": 106347,
-        "last_updated": "2026-11-28T23:36:07.044975+00:00"
+        "size_bytes": 106395,
+        "last_updated": "2026-11-30T23:35:58.191376+00:00"
       },
       "2025": {
         "path": "data/tickers/XLG/XLG-2025.parquet",
         "min_date": "2025-01-02",
         "max_date": "2025-12-31",
         "row_count": 250,
-        "size_bytes": 107550,
-        "last_updated": "2026-11-28T23:36:07.053332+00:00"
+        "size_bytes": 107455,
+        "last_updated": "2026-11-30T23:35:58.199642+00:00"
       },
       "2026": {
         "path": "data/tickers/XLG/XLG-2026.parquet",
         "min_date": "2026-01-02",
-        "max_date": "2026-11-27",
-        "row_count": 228,
-        "size_bytes": 100004,
-        "last_updated": "2026-11-28T23:36:07.061506+00:00"
+        "max_date": "2026-11-30",
+        "row_count": 229,
+        "size_bytes": 100139,
+        "last_updated": "2026-11-30T23:35:58.207873+00:00"
       }
     }
   }
