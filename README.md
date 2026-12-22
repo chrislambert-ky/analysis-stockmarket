@@ -11,13 +11,13 @@ Interactive tools for analyzing investment strategies including Dollar Cost Aver
 ## Quick Links
 
 - Local site entry: `index.html`
-- Pages: `html/dcav2.html`, `html/bodv2.html`, `html/dca-stratv2.html`, `html/bod-stratv2.html`, `html/dca-tickersv2.html`, `html/bod-tickersv2.html`, `html/metricsv2.html`, `html/aboutv2.html`
+- Pages: `html/dcav2.html`, `html/bodv2.html`, `html/dca-stratv2.html`, `html/bod-stratv2.html`, `html/dca-tickersv2.html`, `html/bod-tickersv2.html`, `html/dca-vs-bod.html`, `html/metricsv2.html`, `html/aboutv2.html`
 - ETL: `etl-market-data-v2.py` (generates Parquet datasets under `data/`)
 
 ## Minimum Requirements
 
-- Python 3.15.2
-- pip packages: see `requirements.txt`
+- Python 3.15.2 and pip are required to run the ETL; the frontend itself is static HTML/CSS/JavaScript.
+- Python dependencies are pinned in `requirements.txt`.
 - A modern browser for the frontend (DuckDB-Wasm and ECharts)
 
 ## Getting Started (Local)
@@ -34,17 +34,23 @@ Interactive tools for analyzing investment strategies including Dollar Cost Aver
    .\.venv\Scripts\pip.exe install -r requirements.txt
    ```
 
-3. Run the ETL to generate data files:
+3. Serve the checked-in site and data locally:
+   ```powershell
+   .\.venv\Scripts\python.exe -m http.server 8000
+   # Open http://localhost:8000/
+   ```
+
+4. To refresh market data (optional), run the ETL:
    ```powershell
    .\.venv\Scripts\python.exe .\etl-market-data-v2.py
    ```
-   This writes compressed Parquet files and updates `data/tickers/tickers_index.json`.
+   This downloads adjusted daily prices from Yahoo Finance, regenerates the Parquet datasets and ticker index, and removes legacy generated CSV datasets after a successful run. The ticker universe is configured in `etf_list` in `etl-market-data-v2.py`.
 
-4. Serve the site locally and open the pages:
+5. To verify the generated per-year data and index:
    ```powershell
-   .\.venv\Scripts\python.exe -m http.server 8000
-   # Open http://localhost:8000/html/dcav2.html or http://localhost:8000/html/bodv2.html
+   .\.venv\Scripts\python.exe .\scripts\validate_index.py
    ```
+   The validator reports missing/unreadable files and row-count or date-range mismatches, and writes `data/data_report.json`.
 
 ## 📊 Investment Strategies Analyzed
 
@@ -56,9 +62,8 @@ Interactive tools for analyzing investment strategies including Dollar Cost Aver
 
 ### Buy-on-Dip (BOD)
 - **Method**: Purchase shares when the stock price declines by specified percentages from the previous day's close
-- **Default Strategy**: Buys 1 share per 1–5% decline with configurable decline thresholds
 - **Benefits**: Capitalizes on market downturns and temporary price reductions
-- **Advanced Features**: Up to 10 customizable decline percentages (1%–10%) with individual share quantities per threshold
+- **Advanced Features**: The strategy configurator supports declines from 1%–10%, with a separately configurable share quantity for each threshold. The daily dataset precomputes BOD levels from 1%–25% for the overview and multi-ticker pages.
 
 ### Strategy Comparison
 - Side-by-side analysis of DCA vs BOD performance across different tickers and timeframes
@@ -115,9 +120,10 @@ Interactive tools for analyzing investment strategies including Dollar Cost Aver
 
 ### Key Implementation Notes
 - The ETL script (`etl-market-data-v2.py`) pulls historical OHLC data and writes Parquet datasets. It removes the corresponding generated CSV datasets after a successful run.
+- Yahoo Finance history is requested with `auto_adjust=True`; the resulting OHLC values are adjusted, and the analysis does not model dividends, transaction fees, or taxes.
 - Frontend recomputes cumulative invested/value from per-row `Shares Purchased` and `Dollars Invested` within the user-selected timeframe. This avoids carrying full-history cumulative values into time-filtered views.
 - **BOD semantics**:
-  - Night-before limit orders at `previous close − N%` for N in 1..configured max.
+  - Limit order levels are calculated at `previous close × (1 − N/100)` for declines N in 1..configured max.
   - A level is considered filled if the day Low ≤ target_limit.
   - Executed_Price is recorded as the level's target price (multiple fills on a single day remain distinct).
 - **UI performance**:
@@ -125,14 +131,16 @@ Interactive tools for analyzing investment strategies including Dollar Cost Aver
   - Query results are cached in IndexedDB and invalidated using index metadata.
 
 ### UX Conventions Used Across Pages
-- Default selection on load: ALL tickers + YTD period.
-- Period and ticker controls are independent after load: selecting a ticker does not reset the period and vice versa.
+- Pages with a period control initially use YTD; single-ticker analysis pages require the user to select a ticker, while multi-ticker pages display all available tickers.
+- Period and ticker controls are independent where both controls are available.
 - Tooltips show period-filtered cumulative Invested and Value and the number of Shares (no plotted shares series).
 
 ## 📁 Project Structure
 
 ```
 analysis-stockmarket/
+├── .github/workflows/
+│   └── etl-v2.yml             # Daily ETL, validation, and data commit
 ├── css/                       # Stylesheets
 │   ├── style.css             # Main stylesheet with design system
 │   ├── metrics.css           # Metrics page styling
@@ -143,6 +151,8 @@ analysis-stockmarket/
 │   ├── etl-data-bod.parquet       # Precomputed buy-on-dip levels and flags
 │   └── tickers/                   # Per-ticker, per-year Parquet files
 │       └── tickers_index.json # Metadata index
+├── docs/                      # Deployment, testing, and migration notes
+├── images/                    # Homepage and page illustrations
 ├── html/                      # Analysis pages (v2)
 │   ├── dcav2.html            # Dollar Cost Averaging analysis
 │   ├── bodv2.html            # Buy-on-Dip analysis
@@ -155,10 +165,16 @@ analysis-stockmarket/
 │   └── aboutv2.html          # About page with project documentation
 ├── js/                        # JavaScript utilities
 │   └── v2-shared.js          # Shared utilities for v2 pages
+├── archive/                   # Historical and legacy project files
+├── notebook/                  # Analysis notebook(s)
 ├── scripts/                   # Utility scripts
+│   └── validate_index.py     # Checks ticker index against generated Parquet files
 ├── etl-market-data-v2.py      # Main data collection script
 ├── index.html                 # Homepage with strategy navigation
+├── package.json               # Node package metadata/dependencies
 ├── requirements.txt           # Python dependencies
+├── update-data-to-github.ps1  # Local ETL and GitHub update helper
+├── update-data-to-github.bat  # Batch wrapper for the local helper
 └── README.md                  # This documentation
 ```
 
@@ -202,26 +218,9 @@ analysis-stockmarket/
 - **Real-World Costs**: Calculations do not account for dividends, transaction fees, taxes, or other real-world trading costs.
 - **Consult Professionals**: Please consult with a qualified financial advisor before making investment decisions.
 
-## ETF & Stock Summary
+## Current Ticker Universe
 
-| Ticker | Name & Strategy |
-|--------|-----------------|
-| **TQQQ** | ProShares UltraPro QQQ – 3× daily leveraged exposure to NASDAQ-100 (short-term use only). |
-| **UPRO** | ProShares UltraPro S&P 500 – 3× daily leveraged exposure to the S&P 500 (short-term use only). |
-| **GGLL** | Direxion Daily GOOGL Bull 2× – Leverages Alphabet's daily returns. |
-| **MSFU** | Direxion Daily MSFT Bull – 2× (or possibly 1.5×) leveraged returns of Microsoft stock. |
-| **QQQ** | Invesco QQQ – Nasdaq-100 index fund; tech-heavy, low-cost, long-term exposure. |
-| **FBCG** | Fidelity Blue Chip Growth ETF – Actively managed large-cap growth equity ETF. |
-| **QTOP** | iShares Nasdaq Top 30 ETF – Tracks top 30 NASDAQ-100 companies. |
-| **MGK** | Vanguard Mega Cap Growth ETF – Mega-cap U.S. growth stocks exposure. |
-| **VGT** | Vanguard Information Technology ETF – Broad tech-sector index fund across all market caps. |
-| **SPLG** | SPDR Portfolio S&P 500 ETF – Low-cost S&P 500 index tracker. |
-| **XLG** | Invesco S&P 500 Top 50 ETF – Concentrated top-50 S&P 500 companies exposure. |
-| **TOPT** | iShares Top 20 U.S. Stocks ETF – Focuses on the 20 largest U.S. companies. |
-| **MSFT** | Microsoft Corp – Large-cap tech and cloud services leader. |
-| **GOOGL** | Alphabet Inc. (Class A) – Parent of Google; ad and AI giant. |
-| **HSBC** | HSBC Holdings plc – Global banking and financial services. |
-| **ALLY** | Ally Financial Inc. – Digital-first auto finance and banking services. |
+The ETL currently fetches these 20 symbols: `AAPL`, `ALLY`, `AMZN`, `FBCG`, `FMAG`, `GOOGL`, `HSBC`, `MGK`, `MSFT`, `NVDA`, `OEF`, `QQQ`, `QQQJ`, `QTOP`, `SPYM`, `TOPT`, `TSLA`, `VGT`, `VTI`, and `XLG`. The source of truth is `etf_list` in `etl-market-data-v2.py`; the generated `data/tickers/tickers_index.json` reflects the symbols with available data.
 
 ## Developer Notes: tickers_index.json Schema
 
@@ -265,17 +264,9 @@ Example excerpt:
 
 **Per-ticker file naming convention:** `<SYMBOL>-<YEAR>.parquet`. This makes it simple to query only the requested ticker and years (e.g., `AAPL/AAPL-2025.parquet`).
 
-## CI Suggestion (Optional): Nightly Data Refresh
+## Automated Data Refresh
 
-The GitHub Actions workflow runs `etl-market-data-v2.py` on a cron schedule and commits the updated per-year Parquet files and `tickers_index.json` back to the repository.
-
-Example steps:
-1. Checkout repository
-2. Set up Python and install requirements
-3. Run ETL: `python etl-market-data-v2.py`
-4. If files changed, commit the Parquet data and `tickers_index.json` and push (or sync to storage bucket)
-
-> **Security note:** If you store credentials for S3 or a private host, use repository secrets and restrict write access appropriately.
+The GitHub Actions workflow in `.github/workflows/etl-v2.yml` runs daily at 23:30 UTC and can also be started manually. It installs the pinned Python dependencies, runs the ETL and `scripts/validate_index.py`, uploads `data/data_report.json` as a workflow artifact, and commits changes under `data/` when there are any.
 
 ## Troubleshooting
 
@@ -288,7 +279,7 @@ This is a personal project; PRs and issues are welcome. For larger performance i
 
 ## License
 
-MIT License (see LICENSE)
+No root `LICENSE` file is currently present. `package.json` lists ISC in its metadata; confirm and add the intended license terms before redistribution.
 
 ## Contact
 
